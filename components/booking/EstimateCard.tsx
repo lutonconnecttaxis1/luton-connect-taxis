@@ -44,9 +44,31 @@ function Leg({ title, est }: { title?: string; est: Estimate }) {
     });
   }
 
+  // Airport notice banners: shown when the journey involves an airport end.
+  // The fee is already included in the total; these notes explain why it is there.
+  const pickupFee = est.lines.find((l) => l.key === "airport-pickup");
+  const dropoffFee = est.lines.find((l) => l.key === "airport-dropoff");
+
   return (
     <section className="est__leg">
       {title && <h3 className="est__legtitle">{title}</h3>}
+
+      {/* Airport fee notices – shown before the line items so the customer sees the explanation first */}
+      {pickupFee && (
+        <p className="est__airport-notice">
+          {pickupFee.amount !== null
+            ? t("estimate.airportNotice.pickup", { airport: String(pickupFee.params?.airport ?? ""), fee: gbp(pickupFee.amount) })
+            : t("estimate.airportNotice.pickupPending", { airport: String(pickupFee.params?.airport ?? "") })}
+        </p>
+      )}
+      {dropoffFee && (
+        <p className="est__airport-notice">
+          {dropoffFee.amount !== null
+            ? t("estimate.airportNotice.dropoff", { airport: String(dropoffFee.params?.airport ?? ""), fee: gbp(dropoffFee.amount) })
+            : t("estimate.airportNotice.dropoffPending", { airport: String(dropoffFee.params?.airport ?? "") })}
+        </p>
+      )}
+
       {extras.length > 0 && (
         <dl className="est__lines">
           {extras.map((line) => (

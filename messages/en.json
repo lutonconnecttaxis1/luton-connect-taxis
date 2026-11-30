@@ -1063,6 +1063,12 @@
     "return": "Return",
     "both": "Both journeys <strong>{total}</strong>",
     "confirmedOnQuote": "Confirmed on quote",
+    "airportNotice": {
+      "pickup": "If this is an airport pickup at {airport}, a {fee} airport pickup fee will be added to your final fare.",
+      "pickupPending": "If this is an airport pickup at {airport}, an airport pickup fee will be confirmed on quote.",
+      "dropoff": "If this is an airport drop-off at {airport}, a {fee} airport drop-off fee will be added to your final fare.",
+      "dropoffPending": "If this is an airport drop-off at {airport}, an airport drop-off fee will be confirmed on quote."
+    },
     "disclaimer": "<strong>Not a fixed price.</strong> Contact us on WhatsApp, email or phone to confirm your quote.",
     "bands": {
       "passengers": "{passengers} passengers – night rate applies at any time",

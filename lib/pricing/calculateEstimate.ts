@@ -123,8 +123,9 @@ export function calculateEstimate(input: EstimateInput, rules: EstimateRules = d
       hasPendingFees = true;
       lines.push({ key, label, amount: null, detail: "Confirmed on quote", params: { airport: airport.name } });
     } else {
+      // Airport fees are shown as informational lines but are NOT added to the total.
+      // The notice banners in EstimateCard explain the fee separately.
       lines.push({ key, label, amount: fee, params: { airport: airport.name } });
-      totalPence += pence(fee);
     }
   };
   addAirportFee(input.pickupAirportId, "pickup");
