@@ -24,7 +24,7 @@ export function PageHero({
   const t = getT(locale);
   return (
     <section className="hero hero--page" id="top" data-hero>
-      <Bg photo={photo} className="hero__bg" decorative locale={locale} />
+      <Bg photo={photo} className="hero__bg" decorative priority locale={locale} />
       <div className="hero__shade" aria-hidden="true" />
       <div className="container hero__content">
         <p className="eyebrow" data-reveal>

@@ -61,11 +61,12 @@ describe("buildCsp", () => {
 });
 
 describe("cspMode / cspHeaderName / generateNonce", () => {
-  it("defaults to report-only so a mistake cannot break the live site", () => {
-    assert.equal(cspMode(undefined), "report-only");
-    assert.equal(cspMode(""), "report-only");
-    assert.equal(cspMode("nonsense"), "report-only");
+  it("enforces by default, so a missing setting cannot switch protection off", () => {
+    assert.equal(cspMode(undefined), "enforce");
+    assert.equal(cspMode(""), "enforce");
+    assert.equal(cspMode("nonsense"), "enforce");
     assert.equal(cspMode(" ENFORCE "), "enforce");
+    assert.equal(cspMode(" Report-Only "), "report-only");
     assert.equal(cspMode("off"), "off");
   });
   it("uses the right header for each mode", () => {

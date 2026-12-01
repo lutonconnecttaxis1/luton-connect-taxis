@@ -11,16 +11,18 @@ export type Photo = {
    */
   id: string;
   src: string;
+  /** Optional smaller copy (about 1200px wide) that phones get instead of `src`. */
+  small?: string;
 };
 
-const photo = (id: string, src: string): Photo => ({ id, src });
+const photo = (id: string, src: string, small?: string): Photo => (small ? { id, src, small } : { id, src });
 
 /** Translated alt text of a photo: t("images.<id>"). Pass the `t` from getT(locale) / useT(). */
 export const photoAlt = (t: (key: string) => string, image: Photo): string => t(`images.${image.id}`);
 
 export const images = {
   // Homepage and page banners
-  hero: photo("hero", "/images/hero/hero-section-bg.webp"),
+  hero: photo("hero", "/images/hero/hero-section-bg.webp", "/images/hero/hero-section-bg-1200.webp"),
 
   // Fleet
   taxi: photo("taxi", "/images/fleet/levc-tx-e.webp"),

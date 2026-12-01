@@ -22,6 +22,7 @@ import { londonNow } from "@/lib/pricing/dates";
 import type { TFunction } from "@/lib/i18n/translate";
 import { getRecaptchaToken, loadRecaptcha } from "@/lib/recaptcha-client";
 import type { Quote } from "@/lib/quote";
+import { trackEvent } from "@/lib/analytics";
 import { BookingConfirmation, type ConfirmationData } from "./BookingConfirmation";
 import { EstimateCard, type EstimateState } from "./EstimateCard";
 import { PlaceInput } from "./PlaceInput";
@@ -159,6 +160,8 @@ export function QuoteCard() {
   const trapRef = useRef<HTMLInputElement>(null);
   const openedAt = useRef(0);
   const immediate = useRef(false);
+  // Count the first price shown per visit only, not every re-estimate while the form is edited.
+  const estimateTracked = useRef(false);
 
   const [values, setValues] = useState<Values>(emptyValues);
   const set = <K extends keyof Values>(key: K, value: Values[K]) => setValues((v) => ({ ...v, [key]: value }));
@@ -253,6 +256,11 @@ export function QuoteCard() {
         if (controller.signal.aborted) return;
         if (res.ok && data.ok && data.quote) {
           setEstimate({ status: "ready", quote: data.quote });
+          // Counted in Google Analytics as "a visitor saw a price" (no journey details are sent).
+          if (!estimateTracked.current) {
+            estimateTracked.current = true;
+            trackEvent("quote_estimate");
+          }
         } else {
           setNoRoute(data.error === "no-route");
           setEstimate({ status: "error", message: quoteMessage(t, tm, data.error, data.message, data.hint) });
@@ -359,6 +367,8 @@ export function QuoteCard() {
       } = await res.json().catch(() => ({}));
 
       if (res.ok && data.ok && data.reference) {
+        // Counted in Google Analytics as a booking request; GA4 reports generate_lead as a lead.
+        trackEvent("generate_lead", { form: "booking" });
         setDone({
           reference: data.reference,
           quote: data.quote ?? null,

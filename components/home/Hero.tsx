@@ -11,7 +11,7 @@ export function Hero({ locale }: { locale: Locale }) {
   return (
     <section className="hero" id="top" data-hero>
       <div className="hero__media" aria-hidden="true">
-        <Bg photo={images.hero} className="hero__bg" decorative />
+        <Bg photo={images.hero} className="hero__bg" decorative priority />
         <div className="hero__shade" />
       </div>
 

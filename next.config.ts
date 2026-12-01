@@ -38,7 +38,7 @@ const nextConfig: NextConfig = {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },
   // The Content-Security-Policy is built per request in middleware.ts (rules: lib/security/csp.ts),
-  // because it carries a fresh nonce. Set CSP_MODE=enforce on Vercel to switch it on.
+  // because it carries a fresh nonce. It is enforced by default; set CSP_MODE=report-only on Vercel to go back to test mode.
 };
 
 export default nextConfig;

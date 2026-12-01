@@ -39,8 +39,12 @@ export function Header() {
       <header className="header" data-header>
         <div className="container header__in">
           <Link className="header__logo" href="/" aria-label={t("header.homeAria", { name: siteConfig.name })}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/logo-on-dark.png" alt={siteConfig.name} width={900} height={409} />
+            <picture>
+              {/* 480px copy (27 KB) instead of the 900px original (151 KB); WebP with a PNG fallback. */}
+              <source srcSet="/brand/logo-on-dark-480.webp" type="image/webp" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/logo-on-dark-480.png" alt={siteConfig.name} width={480} height={218} />
+            </picture>
           </Link>
 
           <nav className="header__nav" aria-label={t("header.navMain")}>

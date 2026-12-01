@@ -15,11 +15,14 @@ export const NONCE_HEADER = "x-nonce";
 
 export type CspMode = "off" | "report-only" | "enforce";
 
-/** CSP_MODE on Vercel: "enforce" (blocks), "report-only" (only logs, the default), "off". */
+/**
+ * CSP_MODE on Vercel: "enforce" (blocks, the default since the test period ended on 1 Dec 2026),
+ * "report-only" (only logs – use it while trying out a new third-party tool), "off".
+ */
 export function cspMode(value = process.env.CSP_MODE): CspMode {
   const v = value?.trim().toLowerCase();
-  if (v === "enforce" || v === "off") return v;
-  return "report-only";
+  if (v === "report-only" || v === "off") return v;
+  return "enforce";
 }
 
 export function cspHeaderName(mode: Exclude<CspMode, "off">): string {
