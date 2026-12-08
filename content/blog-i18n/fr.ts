@@ -748,5 +748,158 @@ export const posts: Record<string, PostText> = {
         "x": "Obtenez une estimation instantanée avec notre [formulaire de réservation](/#quote), appelez-nous au [01582 353158](tel:+441582353158), écrivez-nous sur [WhatsApp](https://wa.me/441582353158) ou envoyez un e-mail à [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Nous confirmerons votre trajet et veillerons à ce que votre course soit prête quand vous en avez besoin."
       }
     ]
+  },
+  "luton-airport-parking-vs-taxi": {
+    "title": "Parking à l'aéroport de Luton ou taxi : quelle option est la moins chère et la plus simple ?",
+    "seoTitle": "Parking à Luton ou taxi : que choisir ?",
+    "description": "Parking à l'aéroport de Luton, frais de dépose ou taxi ? Nous comparons le coût réel et les contraintes de chaque option pour vous aider à choisir la moins chère.",
+    "excerpt": "Parkings, zone de dépose ou taxi : ce que coûte vraiment chaque option, et laquelle convient à un week-end ou à deux semaines de vacances.",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Avant chaque départ de l'aéroport de London Luton, la même question revient : prendre la voiture et se garer, demander à quelqu'un de vous déposer ou réserver un taxi ? Chaque option a un coût qui n'est pas toujours évident au départ, entre les tarifs journaliers de parking, les frais de dépose de l'aéroport et le double trajet d'un ami. Ce guide explique ce qu'implique réellement chaque solution, pour que vous choisissiez la façon la moins chère et la plus sereine de commencer vos vacances ou votre voyage d'affaires."
+      },
+      {
+        "t": "h2",
+        "x": "La réponse en bref"
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Court séjour, seul et peu de bagages :** le parking Long Stay ou le train peuvent revenir le moins cher.",
+          "**Une semaine ou plus :** un taxi aller-retour coûte souvent moins que le parking, car les frais de stationnement s'ajoutent chaque jour d'absence.",
+          "**Familles, groupes et bagages lourds :** le taxi est généralement la solution porte à porte la plus simple, et le coût se partage entre tous.",
+          "**Vols très tôt ou très tard :** un taxi réservé évite les navettes des parkings et les gares désertes la nuit."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Combien coûte le parking à l'aéroport de Luton"
+      },
+      {
+        "t": "p",
+        "x": "L'aéroport de London Luton exploite plusieurs parkings officiels. D'après ses [tarifs officiels de parking](https://www.london-luton.co.uk/parking-prices), en vigueur depuis le 22 juin 2026 et vérifiés en décembre 2026, les prix sur place le jour même sont :"
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Terminal Car Parks 1 et 2 :** à quelques minutes à pied du terminal, £75 de 9 à 24 heures et £75 par jour supplémentaire.",
+          "**Mid Stay :** à environ 10 minutes à pied, £40 par jour ou partie de jour.",
+          "**Long Stay :** desservi par une navette gratuite toutes les 20 minutes environ, £35 par jour ou partie de jour."
+        ]
+      },
+      {
+        "t": "p",
+        "x": "L'aéroport indique que réserver en ligne à l'avance peut coûter bien moins cher que payer à la barrière : réservez donc toujours si vous comptez vous garer. Même ainsi, le coût augmente avec chaque jour d'absence. Sept jours au parking Long Stay au tarif sur place représentent £245, sans compter le carburant et l'usure de la voiture. Il faut aussi prévoir du temps pour trouver une place, attendre la navette et rejoindre le terminal, puis refaire tout le chemin au retour, fatigué."
+      },
+      {
+        "t": "note",
+        "x": "Les tarifs de parking de l'aéroport évoluent. Vérifiez les prix à jour sur le site de l'aéroport avant de décider."
+      },
+      {
+        "t": "h2",
+        "x": "Se faire déposer : les coûts cachés"
+      },
+      {
+        "t": "p",
+        "x": "Demander à un ami ou à un proche de vous déposer semble gratuit, mais c'est rarement le cas. Au moment de la rédaction (décembre 2026), les [informations de l'aéroport sur la dépose](https://www.london-luton.co.uk/to-and-from-lla/dropping-off) indiquent que la Drop Off Zone, la plus proche du terminal, coûte £9 jusqu'à 12 minutes, puis £1 par minute supplémentaire. Le paiement se fait en ligne, et les conducteurs qui oublient de payer s'exposent à une pénalité. L'alternative gratuite proposée par l'aéroport consiste à se faire déposer au parking Long Stay, gratuit jusqu'à deux heures, puis à prendre la navette jusqu'au terminal."
+      },
+      {
+        "t": "p",
+        "x": "Reste le trajet lui-même. La personne qui vous dépose fait l'aller-retour jusqu'à l'aéroport, puis recommence à votre retour, souvent à une heure peu pratique. Ajoutez le carburant, les frais de dépose à chaque passage et le service que vous devez désormais rendre, et ce trajet peut coûter plus cher que prévu."
+      },
+      {
+        "t": "h2",
+        "x": "Le train et le DART"
+      },
+      {
+        "t": "p",
+        "x": "Les trains desservent la gare de Luton Airport Parkway, d'où la navette [Luton DART](https://www.lutondart.com/tickets-fares/) vous emmène au terminal en quelques minutes. C'est un bon choix si vous habitez près d'une gare de la ligne et voyagez léger. C'est moins pratique avec des valises, une poussette ou des enfants, lorsque vous devez changer de train en route, ou pour les vols qui partent avant les premiers trains du matin."
+      },
+      {
+        "t": "h2",
+        "x": "Réserver un taxi pour l'aéroport de Luton"
+      },
+      {
+        "t": "p",
+        "x": "Un taxi réservé vous conduit de votre porte au terminal, sans parking, navette ni correspondance. Avec un [transfert aéroport](/services/airport-transfers) de Luton Connect Taxis :"
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Vous voyez une estimation avant de réserver,** avec les frais d'aéroport sur une ligne séparée, donc sans surprise.",
+          "**Vous ne payez que le trajet,** quelle que soit la durée de votre absence. Rien ne s'accumule pendant que votre voiture attend sur un parking.",
+          "**Votre chauffeur vous aide avec les bagages** et vous dépose aussi près du terminal que l'aéroport le permet.",
+          "**Nous suivons votre vol** au retour et ajustons la prise en charge si vous atterrissez en avance ou en retard.",
+          "**Vous payez le chauffeur dans le véhicule,** et la carte bancaire est acceptée."
+        ]
+      },
+      {
+        "t": "p",
+        "x": "Notre [flotte](/fleet) comprend le taxi électrique LEVC TX e, avec rampe d'accès sans marche pour les utilisateurs de fauteuil roulant, et le Mercedes Vito 114, idéal pour les groupes de cinq ou six personnes avec beaucoup de bagages. Partager une course entre plusieurs passagers fait souvent du taxi l'option la moins chère pour les familles et les amis qui voyagent ensemble."
+      },
+      {
+        "t": "note",
+        "x": "Les estimations en ligne ne sont pas des prix fermes. Nous confirmons votre devis par WhatsApp, téléphone ou e-mail avant votre trajet."
+      },
+      {
+        "t": "h2",
+        "x": "Comparaison : quelle option vous convient ?"
+      },
+      {
+        "t": "h3",
+        "x": "Un week-end en ville"
+      },
+      {
+        "t": "p",
+        "x": "Deux ou trois jours avec un bagage cabine ? Si vous habitez près de l'aéroport, une courte [course locale](/services/local-trips) en taxi coûte peu, et si vous habitez près d'une gare, le train mérite d'être étudié. Le parking peut aussi se justifier ici, si vous réservez longtemps à l'avance."
+      },
+      {
+        "t": "h3",
+        "x": "Des vacances d'une ou deux semaines"
+      },
+      {
+        "t": "p",
+        "x": "C'est là que le coût du parking pèse le plus. Comparez le total pour vos dates avec un taxi aller-retour sur notre [formulaire de réservation](/#quote). Pour de nombreux foyers de Luton, Dunstable et Harpenden, le taxi peut revenir moins cher, et à votre retour un chauffeur vous attend au lieu d'une longue marche jusqu'à une voiture glacée. Notre guide des [taxis pour l'aéroport de Luton depuis les quartiers alentour](/blog/taxi-to-luton-airport-from-luton-areas) indique les temps de trajet habituels."
+      },
+      {
+        "t": "h3",
+        "x": "Voyages d'affaires"
+      },
+      {
+        "t": "p",
+        "x": "Les voyageurs fréquents ne veulent pas passer en note de frais une semaine de parking pour un déplacement de deux jours. Un [compte entreprise](/services/corporate-accounts) simplifie les réservations et rend vos frais de déplacement clairs."
+      },
+      {
+        "t": "h3",
+        "x": "Si vous partez d'un autre aéroport"
+      },
+      {
+        "t": "p",
+        "x": "Se garer à Heathrow, Gatwick ou Stansted est tout aussi cher, et la route est plus longue. Nous assurons aussi des [trajets longue distance](/services/long-distance-national-journeys) depuis Luton vers tous les grands aéroports du Royaume-Uni. Lisez notre [guide complet des transferts aéroport depuis Luton](/blog/airport-transfers-from-luton-guide) pour voir comment cela fonctionne."
+      },
+      {
+        "t": "h2",
+        "x": "Cinq façons d'économiser sur votre trajet vers l'aéroport"
+      },
+      {
+        "t": "ol",
+        "x": [
+          "Calculez le coût total pour vos dates exactes, frais de parking ou de dépose dans les deux sens compris, avant de décider.",
+          "Si vous vous garez, réservez en ligne plutôt que de payer à la barrière.",
+          "Partagez un taxi avec vos compagnons de voyage et divisez le prix de la course.",
+          "Réservez votre taxi tôt, surtout pendant les vacances scolaires, les jours fériés et pour les vols à l'aube.",
+          "Indiquez votre numéro de vol lors de la réservation, pour que la prise en charge au retour suive votre vol. Pour en savoir plus, lisez notre guide sur [les retards de vol et vos droits](/blog/flight-delayed-airport-taxi-rights)."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Réservez votre taxi pour l'aéroport de Luton"
+      },
+      {
+        "t": "p",
+        "x": "Obtenez une estimation immédiate sur notre [formulaire de réservation](/#quote), appelez-nous au [01582 353158](tel:+441582353158), écrivez-nous sur [WhatsApp](https://wa.me/441582353158) ou envoyez un e-mail à [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). En plus des transferts aéroport, nous proposons des [taxis pour mariages](/services/wedding-taxi-hire), des [services de coursier](/services/courier-services) le jour même et [d'autres trajets](/services/other-journeys) : une seule entreprise locale pour tous vos déplacements."
+      }
+    ]
   }
 };

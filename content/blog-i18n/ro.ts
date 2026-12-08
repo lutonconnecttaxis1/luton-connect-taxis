@@ -748,5 +748,158 @@ export const posts: Record<string, PostText> = {
         "x": "Aflați o estimare instantanee cu [formularul nostru de rezervare](/#quote), sunați-ne la [01582 353158](tel:+441582353158), scrieți-ne pe [WhatsApp](https://wa.me/441582353158) sau trimiteți un e-mail la [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Vă confirmăm cursa și ne asigurăm că mașina vă așteaptă când aveți nevoie."
       }
     ]
+  },
+  "luton-airport-parking-vs-taxi": {
+    "title": "Parcare la Aeroportul Luton sau taxi: ce este mai ieftin și mai simplu pentru călătoria ta?",
+    "seoTitle": "Parcare la Luton sau taxi: ce alegi?",
+    "description": "Parcare la Aeroportul Luton, taxa de drop-off sau taxi? Comparăm costurile reale și bătăile de cap ale fiecărei variante, ca să alegi drumul cel mai ieftin.",
+    "excerpt": "Parcări, zona de drop-off sau taxi: cât costă de fapt fiecare și ce se potrivește unui weekend sau unei vacanțe de două săptămâni.",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Înainte de fiecare zbor de pe Aeroportul London Luton apare aceeași întrebare: mergi cu mașina și o parchezi, rogi pe cineva să te ducă sau rezervi un taxi? Fiecare variantă are un cost care nu se vede mereu de la început, de la tarifele zilnice de parcare la taxa aeroportului pentru drop-off și drumul dus-întors al unui prieten. Acest ghid explică ce presupune de fapt fiecare opțiune, ca să alegi cel mai ieftin și mai liniștit mod de a-ți începe vacanța sau călătoria de afaceri."
+      },
+      {
+        "t": "h2",
+        "x": "Răspunsul pe scurt"
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Călătorie scurtă, singur, cu bagaj puțin:** parcarea Long Stay sau trenul pot ieși cel mai ieftin.",
+          "**O săptămână sau mai mult:** un taxi dus-întors costă adesea mai puțin decât parcarea, pentru că taxele de parcare cresc cu fiecare zi în care lipsești.",
+          "**Familii, grupuri și bagaje grele:** taxiul este de obicei cea mai simplă variantă de la ușă la ușă, iar costul se împarte între toți.",
+          "**Zboruri foarte devreme sau foarte târziu:** un taxi rezervat din timp te scutește de navetele din parcări și de gările pustii pe întuneric."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Cât costă parcarea la Aeroportul Luton"
+      },
+      {
+        "t": "p",
+        "x": "Aeroportul London Luton are mai multe parcări oficiale. Conform [tarifelor oficiale de parcare](https://www.london-luton.co.uk/parking-prices), valabile din 22 iunie 2026 și verificate în decembrie 2026, prețurile plătite la barieră în ziua respectivă sunt:"
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Terminal Car Parks 1 și 2:** la câteva minute de mers pe jos de terminal, £75 pentru 9–24 de ore și £75 pentru fiecare zi în plus.",
+          "**Mid Stay:** la aproximativ 10 minute de mers pe jos, £40 pentru fiecare zi sau parte de zi.",
+          "**Long Stay:** deservită de un autobuz-navetă gratuit care circulă cam la fiecare 20 de minute, £35 pentru fiecare zi sau parte de zi."
+        ]
+      },
+      {
+        "t": "p",
+        "x": "Aeroportul spune că rezervarea online în avans poate fi mult mai ieftină decât plata la barieră, așa că rezervă întotdeauna din timp dacă vrei să parchezi. Chiar și așa, costul crește cu fiecare zi de absență. Șapte zile în parcarea Long Stay la prețul de la barieră înseamnă £245, fără combustibil și uzura mașinii. Mai ai nevoie și de timp ca să găsești un loc, să aștepți naveta și să ajungi cu ea la terminal, iar la întoarcere, obosit, faci totul invers."
+      },
+      {
+        "t": "note",
+        "x": "Tarifele de parcare ale aeroportului se schimbă. Verifică cele mai noi prețuri pe site-ul aeroportului înainte să te decizi."
+      },
+      {
+        "t": "h2",
+        "x": "Când te duce cineva: costurile ascunse"
+      },
+      {
+        "t": "p",
+        "x": "Să rogi un prieten sau o rudă să te ducă pare gratuit, dar rareori este. La momentul redactării (decembrie 2026), [informațiile aeroportului despre drop-off](https://www.london-luton.co.uk/to-and-from-lla/dropping-off) arată că Drop Off Zone, cea mai apropiată de terminal, costă £9 pentru până la 12 minute, apoi £1 pentru fiecare minut în plus. Plata se face online, iar șoferii care uită să plătească pot primi o penalitate. Alternativa gratuită oferită de aeroport este să fii lăsat în parcarea Long Stay, gratuită până la două ore, de unde iei naveta până la terminal."
+      },
+      {
+        "t": "p",
+        "x": "Apoi mai este drumul în sine. Cel care te duce face drumul până la aeroport și înapoi, apoi îl repetă la întoarcerea ta, adesea la o oră nepotrivită. Adună combustibilul, taxa de drop-off la fiecare drum și favoarea pe care acum o datorezi, iar o ocazie poate costa mai mult decât crezi."
+      },
+      {
+        "t": "h2",
+        "x": "Cu trenul și cu DART"
+      },
+      {
+        "t": "p",
+        "x": "Trenurile opresc la gara Luton Airport Parkway, de unde naveta [Luton DART](https://www.lutondart.com/tickets-fares/) te duce la terminal în câteva minute. Este o alegere bună dacă locuiești lângă o gară de pe linie și călătorești cu bagaj puțin. Este mai puțin comod cu valize, cărucioare sau copii, când trebuie să schimbi trenul pe drum sau pentru zborurile care pleacă înainte de primele trenuri ale dimineții."
+      },
+      {
+        "t": "h2",
+        "x": "Rezervarea unui taxi până la Aeroportul Luton"
+      },
+      {
+        "t": "p",
+        "x": "Un taxi rezervat din timp te duce de la ușa casei până la terminal, fără parcări, navete sau schimbări. Cu un [transfer la aeroport](/services/airport-transfers) de la Luton Connect Taxis:"
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Vezi o estimare înainte de rezervare,** cu taxa de aeroport afișată pe un rând separat, deci fără surprize.",
+          "**Plătești doar călătoria,** indiferent cât timp lipsești. Nimic nu se adună cât timp mașina ta stă într-o parcare.",
+          "**Șoferul te ajută cu bagajele** și te lasă cât de aproape de terminal permite aeroportul.",
+          "**Urmărim zborul tău** la întoarcere și ajustăm preluarea dacă aterizezi mai devreme sau mai târziu.",
+          "**Plătești șoferul în mașină,** iar plata cu cardul este acceptată."
+        ]
+      },
+      {
+        "t": "p",
+        "x": "[Flota](/fleet) noastră include taxiul electric LEVC TX e, cu acces pe rampă fără trepte pentru utilizatorii de scaun cu rotile, și Mercedes Vito 114, potrivit pentru grupuri de cinci sau șase persoane cu mult bagaj. Împărțirea unei curse între mai mulți pasageri face adesea din taxi cea mai ieftină variantă pentru familiile și prietenii care călătoresc împreună."
+      },
+      {
+        "t": "note",
+        "x": "Estimările online nu sunt prețuri fixe. Confirmăm oferta prin WhatsApp, telefon sau e-mail înainte de călătorie."
+      },
+      {
+        "t": "h2",
+        "x": "Comparație: ce variantă ți se potrivește?"
+      },
+      {
+        "t": "h3",
+        "x": "O escapadă de weekend"
+      },
+      {
+        "t": "p",
+        "x": "Două-trei zile cu bagaj de mână? Dacă locuiești aproape de aeroport, o [cursă locală](/services/local-trips) scurtă cu taxiul costă puțin, iar dacă stai lângă o gară, merită să te uiți la tren. Și parcarea poate avea sens aici, dacă o rezervi cu mult timp înainte."
+      },
+      {
+        "t": "h3",
+        "x": "O vacanță de una sau două săptămâni"
+      },
+      {
+        "t": "p",
+        "x": "Aici costurile de parcare se simt cel mai tare. Compară totalul pentru datele tale cu un taxi dus-întors în [formularul de rezervare](/#quote). Pentru multe familii din Luton, Dunstable și Harpenden, taxiul poate ieși mai avantajos, iar la întoarcere te așteaptă un șofer, nu un drum lung până la o mașină rece. Ghidul nostru despre [taxiuri spre Aeroportul Luton din zonele locale](/blog/taxi-to-luton-airport-from-luton-areas) arată duratele obișnuite ale drumului."
+      },
+      {
+        "t": "h3",
+        "x": "Călătorii de afaceri"
+      },
+      {
+        "t": "p",
+        "x": "Cine zboară des nu vrea să deconteze o săptămână de parcare pentru o călătorie de două zile. Un [cont corporate](/services/corporate-accounts) face rezervările simple și costurile de transport clare."
+      },
+      {
+        "t": "h3",
+        "x": "Dacă zbori de pe alt aeroport"
+      },
+      {
+        "t": "p",
+        "x": "Parcarea la Heathrow, Gatwick sau Stansted este la fel de scumpă, iar drumul este mai lung. Facem și [călătorii pe distanțe lungi](/services/long-distance-national-journeys) din Luton către toate aeroporturile mari din Marea Britanie. Citește [ghidul nostru complet despre transferurile la aeroport din Luton](/blog/airport-transfers-from-luton-guide) ca să vezi cum funcționează."
+      },
+      {
+        "t": "h2",
+        "x": "Cinci moduri de a economisi la drumul spre aeroport"
+      },
+      {
+        "t": "ol",
+        "x": [
+          "Calculează costul total pentru datele tale exacte, inclusiv taxele de parcare sau de drop-off în ambele sensuri, înainte să te decizi.",
+          "Dacă parchezi, rezervă online în loc să plătești la barieră.",
+          "Ia un taxi împreună cu cei cu care călătorești și împărțiți costul cursei.",
+          "Rezervă taxiul din timp, mai ales în vacanțele școlare, în zilele libere legale și pentru zborurile din zori.",
+          "Adaugă numărul zborului la rezervare, ca preluarea de la întoarcere să se adapteze zborului. Află mai multe în ghidul nostru despre [întârzierile de zbor și drepturile tale](/blog/flight-delayed-airport-taxi-rights)."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Rezervă-ți taxiul spre Aeroportul Luton"
+      },
+      {
+        "t": "p",
+        "x": "Obține o estimare instant în [formularul de rezervare](/#quote), sună-ne la [01582 353158](tel:+441582353158), scrie-ne pe [WhatsApp](https://wa.me/441582353158) sau trimite un e-mail la [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Pe lângă transferurile la aeroport, ne ocupăm și de [taxi pentru nunți](/services/wedding-taxi-hire), [servicii de curierat](/services/courier-services) în aceeași zi și [alte călătorii](/services/other-journeys), așa că te poți baza pe o singură firmă locală pentru orice drum."
+      }
+    ]
   }
 };
