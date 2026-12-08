@@ -32,10 +32,12 @@ function route(overrides: Partial<RouteInfo> = {}): RouteInfo {
 }
 
 describe("buildQuote", () => {
-  it("prices Luton → Heathrow: £8 + 25 miles × £2.40 + £7 airport drop-off = £75", () => {
+  // Airport fees are shown on their own line but not added to the total (owner decision, 30 Nov 2026).
+  it("prices Luton → Heathrow: £8 + 25 miles × £2.40 = £68, with the £7 airport drop-off fee shown separately", () => {
     const r = buildQuote(journey(), route());
     assert.ok(r.ok);
-    assert.equal(r.quote.total, 75);
+    assert.equal(r.quote.total, 68);
+    assert.equal(r.quote.outbound.lines.some((l) => l.key === "airport-dropoff" && l.amount === 7), true);
     assert.equal(r.quote.dropoff.airport, "London Heathrow");
     assert.equal(r.quote.pickup.airport, null);
     assert.equal(r.quote.returnLeg, null);
@@ -56,10 +58,10 @@ describe("buildQuote", () => {
     assert.ok(r.ok);
     const back = r.quote.returnLeg;
     assert.ok(back);
-    // Return starts at Heathrow: its pickup fee (£7, same as its drop-off fee) is added
+    // Return starts at Heathrow: its pickup fee (£7, same as its drop-off fee) is shown, not added
     assert.equal(back.lines.some((l) => l.key === "airport-pickup" && l.amount === 7), true);
-    assert.equal(back.total, 75); // £8 + £60 day rate + £7 Heathrow pickup
-    assert.equal(r.quote.total, 150);
+    assert.equal(back.total, 68); // £8 + £60 day rate
+    assert.equal(r.quote.total, 136);
     assert.equal(r.quote.hasPendingFees, false);
   });
 
@@ -67,7 +69,7 @@ describe("buildQuote", () => {
     const r = buildQuote(journey({ returnTrip: { date: "2026-10-09", time: "23:30" } }), route());
     assert.ok(r.ok && r.quote.returnLeg);
     assert.equal(r.quote.returnLeg.band, "night");
-    assert.equal(r.quote.returnLeg.total, 92); // £10 + £75 + £7 Heathrow pickup
+    assert.equal(r.quote.returnLeg.total, 85); // £10 + £75 (Heathrow pickup fee shown separately)
   });
 
   it("asks for a call on very long journeys and for more than 6 people", () => {
@@ -86,13 +88,15 @@ describe("buildQuote", () => {
     const luton = { placeId: "ChIJ_luton_airport1", text: "London Luton Airport (LTN), Luton, UK" };
     const ibis = { placeId: "ChIJ_ibis_hotel_001", text: "ibis London Luton Airport, Spittlesea Road, Luton, UK" };
 
-    it("airport pickup to a hotel next to it: only the pickup fee → £19.88", () => {
+    // Fees are shown as lines but not added to the total: £8 + 1.2 × £2.40 = £10.88.
+    it("airport pickup to a hotel next to it: only the pickup fee is shown → £10.88", () => {
       const r = buildQuote(journey({ pickup: luton, dropoff: ibis }), hotelRoute, {
         pickup: ["airport", "point_of_interest", "establishment"],
         dropoff: ["lodging", "point_of_interest", "establishment"],
       });
       assert.ok(r.ok);
-      assert.equal(r.quote.total, 19.88);
+      assert.equal(r.quote.total, 10.88);
+      assert.equal(r.quote.outbound.lines.some((l) => l.key === "airport-pickup" && l.amount === 9), true);
       assert.equal(r.quote.pickup.airport, "London Luton");
       assert.equal(r.quote.dropoff.airport, null);
       assert.equal(r.quote.outbound.lines.some((l) => l.key === "airport-dropoff"), false);
@@ -104,17 +108,20 @@ describe("buildQuote", () => {
         dropoff: ["airport"],
       });
       assert.ok(r.ok);
-      assert.equal(r.quote.total, 19.88);
+      assert.equal(r.quote.total, 10.88);
+      assert.equal(r.quote.outbound.lines.some((l) => l.key === "airport-dropoff" && l.amount === 9), true);
       assert.equal(r.quote.outbound.lines.some((l) => l.key === "airport-pickup"), false);
     });
 
-    it("both ends are airports: both fees are added", () => {
+    it("both ends are airports: both fees are shown, neither is added", () => {
       const r = buildQuote(journey({ pickup: luton, dropoff: { placeId: "ChIJ_heathrow_air_1", text: "Heathrow Airport, UK" } }), route({ miles: 25, start: LUTON_AIRPORT }), {
         pickup: ["airport"],
         dropoff: ["airport"],
       });
       assert.ok(r.ok);
-      assert.equal(r.quote.total, 8 + 60 + 9 + 7);
+      assert.equal(r.quote.total, 8 + 60);
+      assert.equal(r.quote.outbound.lines.some((l) => l.key === "airport-pickup" && l.amount === 9), true);
+      assert.equal(r.quote.outbound.lines.some((l) => l.key === "airport-dropoff" && l.amount === 7), true);
     });
 
     it("no airport at either end: no airport fee, even if a hotel is inside an airport area", () => {

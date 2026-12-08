@@ -61,12 +61,13 @@ describe("worked examples from the client's spec (PROJECT_CONTEXT §6.3)", () =>
     );
   });
 
-  it("25 miles, day, drop-off at Heathrow (£7) → £75.00", () => {
-    assert.equal(total({ miles: 25, dropoffAirportId: "heathrow" }), 75);
+  // Airport fees are shown on their own line but not added to the total (owner decision, 30 Nov 2026).
+  it("25 miles, day, drop-off at Heathrow → £68.00 (the £7 fee is shown separately)", () => {
+    assert.equal(total({ miles: 25, dropoffAirportId: "heathrow" }), 68);
   });
 
-  it("10 miles, day, drop-off at Luton (£9) → £41.00", () => {
-    assert.equal(total({ miles: 10, dropoffAirportId: "luton" }), 41);
+  it("10 miles, day, drop-off at Luton → £32.00 (the £9 fee is shown separately)", () => {
+    assert.equal(total({ miles: 10, dropoffAirportId: "luton" }), 32);
   });
 });
 
@@ -102,15 +103,25 @@ describe("rounding", () => {
 });
 
 describe("airport fees", () => {
-  it("adds both fees when a journey starts and ends at airports", () => {
+  // Owner decision, 30 Nov 2026: airport fees are shown as their own lines but are NOT added to the total.
+  const feeLine = (r: ReturnType<typeof calculateEstimate>, key: string) => (r.ok ? r.lines.find((l) => l.key === key) : undefined);
+
+  it("shows both fees when a journey starts and ends at airports, without adding them to the total", () => {
     // Stansted pickup £10 + Heathrow drop-off £7
-    assert.equal(total({ miles: 10, pickupAirportId: "stansted", dropoffAirportId: "heathrow" }), 8 + 24 + 10 + 7);
+    const r = calculateEstimate(base({ miles: 10, pickupAirportId: "stansted", dropoffAirportId: "heathrow" }));
+    assert.ok(r.ok);
+    assert.equal(r.total, 8 + 24);
+    assert.equal(feeLine(r, "airport-pickup")?.amount, 10);
+    assert.equal(feeLine(r, "airport-dropoff")?.amount, 7);
   });
 
-  it("charges a pickup fee at Luton, Heathrow and Gatwick (same as their drop-off fee)", () => {
-    assert.equal(total({ miles: 10, pickupAirportId: "luton" }), 8 + 24 + 9);
-    assert.equal(total({ miles: 10, pickupAirportId: "heathrow" }), 8 + 24 + 7);
-    assert.equal(total({ miles: 10, pickupAirportId: "gatwick" }), 8 + 24 + 10);
+  it("shows a pickup fee at Luton, Heathrow and Gatwick (same as their drop-off fee), outside the total", () => {
+    for (const [id, fee] of [["luton", 9], ["heathrow", 7], ["gatwick", 10]] as const) {
+      const r = calculateEstimate(base({ miles: 10, pickupAirportId: id }));
+      assert.ok(r.ok);
+      assert.equal(r.total, 8 + 24);
+      assert.equal(feeLine(r, "airport-pickup")?.amount, fee);
+    }
   });
 
   it("shows 'confirmed on quote' when the fee has not been supplied", () => {

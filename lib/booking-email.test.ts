@@ -53,7 +53,7 @@ describe("business email", () => {
     assert.match(mail.text, /07700 900123/);
     assert.match(mail.text, /https:\/\/wa\.me\/447700900123/);
     assert.match(mail.text, /not a fixed price/);
-    assert.match(mail.text, /£75\.00/);
+    assert.match(mail.text, /£68\.00/); // airport fee shown separately, not in the total
     assert.match(mail.text, /Excluding Dart charges/);
     assert.match(mail.text, /pays the driver in the car/);
   });
