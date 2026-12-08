@@ -7,8 +7,6 @@ out/
 next-env.d.ts
 
 # env files – NEVER commit real keys
-.env
-.env.local
 .env.*.local
 
 # firebase / vercel
@@ -31,3 +29,4 @@ _to_delete/
 Claude outputs/
 
 # local env file (secrets)
+config.bat

@@ -15,7 +15,7 @@ describe("page titles stay short enough for search results", () => {
   for (const locale of locales) {
     it(`${locale}: home, section, service and legal titles`, () => {
       const t = getT(locale);
-      const home = `${siteConfig.name} – ${t("meta.tagline")}`;
+      const home = `${t("meta.tagline")} | ${siteConfig.name}`;
       assert.ok(home.length <= MAX_TITLE, `home title ${home.length}: ${home}`);
 
       const titles = [
@@ -26,6 +26,7 @@ describe("page titles stay short enough for search results", () => {
         t("legal.terms.title"),
         t("legal.cookies.title"),
         ...services.map((s) => t(`services.items.${s.slug}.name`)),
+        ...services.filter((s) => t.has(`services.items.${s.slug}.seoTitle`)).map((s) => t(`services.items.${s.slug}.seoTitle`)),
       ];
       for (const title of titles) {
         assert.ok(title.length + SUFFIX <= MAX_TITLE, `"${title}" is ${title.length + SUFFIX} characters with the site name`);

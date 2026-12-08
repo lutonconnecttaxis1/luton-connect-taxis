@@ -249,7 +249,7 @@ const delays: BlogPost = {
   blocks: [
     {
       t: "p",
-      x: "Flight delays are a fact of life for anyone who flies regularly. A late departure can turn a smooth trip into a long wait, a missed connection and a taxi that is no longer where you need it. This guide explains why flights get delayed, what UK rules say you are entitled to, and how a pre-booked [airport taxi](/services/airport-transfers) can take at least one worry off your list.",
+      x: "Flight delays are a fact of life for anyone who flies regularly. A late departure can turn a smooth trip into a long wait, a missed connection and a taxi that is no longer where you need it. This guide explains why flights get delayed, what UK rules say you are entitled to, and how a pre-booked [Luton Airport taxi](/services/airport-transfers) can take at least one worry off your list.",
     },
     {
       t: "note",

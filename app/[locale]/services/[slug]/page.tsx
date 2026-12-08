@@ -10,6 +10,7 @@ import { siteConfig } from "@/config/site";
 import { locales, resolveLocale } from "@/lib/i18n/config";
 import { getT } from "@/lib/i18n/messages";
 import { fitDescription, pageMetadata } from "@/lib/i18n/seo";
+import { serviceJsonLd } from "@/lib/structured-data";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -24,15 +25,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!service) return {};
   const t = getT(loc);
   return pageMetadata(loc, `/services/${service.slug}`, {
-    title: t(`services.items.${service.slug}.name`),
-    // The lead is trimmed so the call-to-action after it always fits in the search-result description.
-    description: t("services.page.metaDescription", {
-      lead: fitDescription(
-        t(`services.items.${service.slug}.lead`),
-        158 - t("services.page.metaDescription", { lead: "", phone: siteConfig.phone.display }).length,
-      ),
-      phone: siteConfig.phone.display,
-    }),
+    title: serviceTitle(t, service.slug),
+    description: serviceDescription(t, service.slug),
+  });
+}
+
+type T = ReturnType<typeof getT>;
+
+/** The title in search results: a keyword-led `seoTitle` where the service has one (e.g. "Luton Airport Taxi…"), else its name. */
+function serviceTitle(t: T, slug: string): string {
+  const key = `services.items.${slug}`;
+  return t.has(`${key}.seoTitle`) ? t(`${key}.seoTitle`) : t(`${key}.name`);
+}
+
+/** The lead is trimmed so the call-to-action after it always fits in the search-result description. */
+function serviceDescription(t: T, slug: string): string {
+  return t("services.page.metaDescription", {
+    lead: fitDescription(
+      t(`services.items.${slug}.lead`),
+      158 - t("services.page.metaDescription", { lead: "", phone: siteConfig.phone.display }).length,
+    ),
+    phone: siteConfig.phone.display,
   });
 }
 
@@ -49,9 +62,17 @@ export default async function ServicePage({ params }: Props) {
   const features = t.has(`${key}.features`) ? t.raw<Array<{ title: string; text: string }>>(`${key}.features`) : null;
   const faqs = t.raw<Array<{ q: string; a: string }>>(`${key}.faqs`);
   const steps = t.raw<Array<{ title: string; text: string }>>("services.page.steps");
+  // Longer, keyword-rich guide text (e.g. "Taxi to Luton Airport") for the services that have it.
+  const sections = t.has(`${key}.sections`) ? t.raw<Array<{ title: string; text: string }>>(`${key}.sections`) : null;
+  const jsonLd = serviceJsonLd(loc, service.slug, {
+    name: serviceTitle(t, service.slug),
+    description: serviceDescription(t, service.slug),
+    faqs,
+  });
 
   return (
     <SiteShell locale={loc}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
       <PageHero
         locale={loc}
         eyebrow={t("services.page.eyebrow")}
@@ -96,6 +117,19 @@ export default async function ServicePage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {sections && (
+        <section className="sec sec--light svc-guide">
+          <div className="container svc-guide__grid">
+            {sections.map(({ title, text }, i) => (
+              <article key={title} data-reveal style={{ ["--d" as string]: `${i * 80}ms` }}>
+                <h2>{title}</h2>
+                <p>{text}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="sec sec--dark faq">
         <div className="container faq__grid">

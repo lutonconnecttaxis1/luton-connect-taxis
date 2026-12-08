@@ -1367,7 +1367,7 @@ img {
 }
 .footer__grid {
   display: grid;
-  grid-template-columns: 1.5fr 1fr 0.8fr 1fr;
+  grid-template-columns: 1.4fr 1fr 1.1fr 0.8fr 1fr;
   gap: clamp(32px, 5vw, 72px);
 }
 .footer__brand {
@@ -1673,6 +1673,25 @@ img {
 }
 .hero--page .hero__content {
   padding-bottom: clamp(48px, 7vw, 96px);
+}
+
+/* service guide: longer text blocks with their own H2s (e.g. "Taxi to Luton Airport") */
+.svc-guide {
+  padding-top: 0;
+}
+.svc-guide__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(28px, 4vw, 56px);
+}
+.svc-guide h2 {
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+.svc-guide p {
+  color: var(--muted-l);
+  line-height: 1.65;
 }
 
 /* service intro: what's included */

@@ -1,4 +1,6 @@
 import { resolveLocale } from "@/lib/i18n/config";
+import { getT } from "@/lib/i18n/messages";
+import { businessJsonLd } from "@/lib/structured-data";
 import { SiteShell } from "@/components/home/SiteShell";
 import { Hero } from "@/components/home/Hero";
 import { Marquee } from "@/components/home/Marquee";
@@ -16,6 +18,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const loc = resolveLocale(locale);
   return (
     <SiteShell locale={loc}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: businessJsonLd(loc, getT(loc)("meta.description")) }} />
       <Hero locale={loc} />
       <Marquee locale={loc} />
       <Intro locale={loc} />

@@ -233,6 +233,12 @@
     "return": "Retur",
     "both": "Ambele curse <strong>{total}</strong>",
     "confirmedOnQuote": "Se confirmă prin ofertă",
+    "airportNotice": {
+      "pickup": "Dacă este o preluare de la aeroportul {airport}, la tariful final se adaugă o taxă de preluare de {fee}.",
+      "pickupPending": "Dacă este o preluare de la aeroportul {airport}, taxa de preluare va fi confirmată odată cu oferta.",
+      "dropoff": "Dacă este o cursă spre aeroportul {airport}, la tariful final se adaugă o taxă de debarcare de {fee}.",
+      "dropoffPending": "Dacă este o cursă spre aeroportul {airport}, taxa de debarcare va fi confirmată odată cu oferta."
+    },
     "disclaimer": "<strong>Nu este un preț fix.</strong> Contactați-ne pe WhatsApp, prin e-mail sau telefonic pentru a vă confirma oferta.",
     "bands": {
       "passengers": "{passengers} pasageri – se aplică tariful de noapte la orice oră",
@@ -317,7 +323,7 @@
   "home": {
     "hero": {
       "eyebrow": "Taxiuri Hackney Carriage · Luton",
-      "line1": "Servicii de taxi în Luton.",
+      "line1": "Taxi Luton și aeroport.",
       "line2": "La timp,",
       "line3": "de fiecare dată.",
       "lead": "Taxi spre și dinspre Luton, Heathrow, Gatwick, Stansted și London City Airport, precum și toate celelalte aeroporturi din Marea Britanie. Acoperim toate cursele locale, călătoriile naționale pe distanțe lungi și conturile corporate.",
@@ -841,8 +847,8 @@
     "translationNotice": "Această traducere este oferită doar pentru comoditate. În caz de diferențe, versiunea în limba engleză este textul care face fe din punct de vedere juridic."
   },
   "meta": {
-    "tagline": "Taxi pentru aeroporturi și curse lungi",
-    "description": "Luton Connect Taxis: taxi spre și dinspre Luton, Heathrow, Gatwick, Stansted și London City, plus curse locale și pe distanțe lungi. Sunați la 01582 353158."
+    "tagline": "Taxi Luton și taxi Aeroport Luton (LTN)",
+    "description": "Taxi în Luton: taxi Aeroport Luton (LTN) și transferuri la Heathrow, Gatwick, Stansted și London City, plus curse locale. Sunați la 01582 353158."
   },
   "mobileBar": {
     "label": "Contactați-ne",
@@ -1017,10 +1023,25 @@
     "items": {
       "airport-transfers": {
         "name": "Transferuri la aeroport",
+        "seoTitle": "Taxi Aeroport Luton (LTN) și transferuri",
         "meta": "Luton, Heathrow, Gatwick, Stansted, London City și toate aeroporturile din Marea Britanie",
-        "title": "Transferuri la aeroport.",
-        "lead": "Taxi spre și dinspre Luton, Heathrow, Gatwick, Stansted și London City Airport – precum și toate celelalte aeroporturi din Marea Britanie.",
+        "title": "Taxi Aeroport Luton și transferuri.",
+        "lead": "Taxiuri rezervate în avans pentru Aeroportul Luton, cu monitorizarea zborului și întâmpinare la sosire, plus transferuri la Heathrow, Gatwick, Stansted, London City și toate aeroporturile din Marea Britanie.",
         "statement": "Indiferent de unde zburați sau unde aterizați, vă urmărim zborul, vă așteptăm acolo unde aterizați și vă ducem din ușă în ușă.",
+        "sections": [
+          {
+            "title": "Taxi spre Aeroportul Luton",
+            "text": "Rezervați un taxi spre Aeroportul London Luton (LTN) de acasă, de la hotel sau de la birou din Luton, Dunstable, Harpenden, Hitchin sau din împrejurimi. Vă luăm la ora potrivită zborului dumneavoastră, vă ajutăm cu bagajele și vă lăsăm în zona de debarcare a terminalului, fără parcări sau autobuze-navetă."
+          },
+          {
+            "title": "Taxi de la Aeroportul Luton",
+            "text": "Aterizați la Luton? Spuneți-ne numărul zborului când rezervați. Urmărim zborul, șoferul vă întâmpină la sosire, iar punctul de întâlnire îl stabilim cu dumneavoastră în avans: fără coadă la stația de taxi după o călătorie lungă."
+          },
+          {
+            "title": "Transferuri la Heathrow, Gatwick, Stansted și London City",
+            "text": "Din Luton mergem și la toate celelalte aeroporturi din Londra și la aeroporturi din toată Marea Britanie, cu un LEVC TX e accesibil scaunelor rulante sau cu un Mercedes Vito 114 pentru grupuri de cinci sau șase persoane cu bagaje suplimentare."
+          }
+        ],
         "includes": [
           "Preluări și transferuri la toate aeroporturile din Marea Britanie",
           "Monitorizarea zborului, pentru a ne ajusta dacă aterizați mai devreme sau mai târziu",
@@ -1040,6 +1061,14 @@
           {
             "q": "Pot plăti în mașină?",
             "a": "Da. Plătiți șoferului, în mașină, iar plățile cu cardul sunt acceptate."
+          },
+          {
+            "q": "Unde mă așteaptă șoferul la Aeroportul Luton?",
+            "a": "Stabilim punctul de întâlnire cu dumneavoastră înainte de călătorie. Șoferul urmărește zborul și vă așteaptă când ieșiți din zona de sosiri."
+          },
+          {
+            "q": "Pot rezerva un taxi spre Aeroportul Luton pentru un zbor devreme dimineața?",
+            "a": "Da. Rezervați din timp și spuneți-ne ora zborului; stabilim o oră de preluare care să vă aducă la terminal cu timp suficient."
           }
         ]
       },
@@ -1128,6 +1157,7 @@
       },
       "local-trips": {
         "name": "Curse locale",
+        "seoTitle": "Taxi în Luton pentru curse locale",
         "meta": "Luton și orașele din apropiere, drumuri la școală",
         "title": "Curse locale.",
         "lead": "Călătorii de zi cu zi în Luton și în zona înconjurătoare, de la drumul la școală până la supermarket.",
@@ -1156,6 +1186,7 @@
       },
       "long-distance-national-journeys": {
         "name": "Călătorii pe distanțe lungi",
+        "seoTitle": "Taxi pe distanțe lungi din Luton",
         "meta": "În toată țara, din ușă în ușă",
         "title": "Călătorii naționale pe distanțe lungi.",
         "lead": "Călătorii confortabile, din ușă în ușă, oriunde în Marea Britanie.",

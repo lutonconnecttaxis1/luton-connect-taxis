@@ -36,7 +36,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     metadataBase: new URL(siteConfig.url),
     title: {
-      default: `${siteConfig.name} – ${t("meta.tagline")}`,
+      // Keywords first ("Luton Taxis & Luton Airport Taxi…"), brand last, like every other page.
+      default: `${t("meta.tagline")} | ${siteConfig.name}`,
       template: `%s | ${siteConfig.name}`,
     },
     description: t("meta.description"),

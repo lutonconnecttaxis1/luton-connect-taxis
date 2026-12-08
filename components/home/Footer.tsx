@@ -3,6 +3,7 @@ import { siteConfig } from "@/config/site";
 import type { Locale } from "@/lib/i18n/config";
 import { getT } from "@/lib/i18n/messages";
 import { CookieSettingsButton } from "./CookieSettingsButton";
+import { services } from "./service-data";
 
 export function Footer({ locale }: { locale: Locale }) {
   const t = getT(locale);
@@ -36,6 +37,18 @@ export function Footer({ locale }: { locale: Locale }) {
             ))}
             {address.postcode}
           </address>
+        </div>
+
+        {/* Every service page linked from every page: helps visitors and tells Google these pages matter. */}
+        <div>
+          <h3>{t("header.nav.services")}</h3>
+          <ul>
+            {services.map((s) => (
+              <li key={s.slug}>
+                <Link href={`/services/${s.slug}`}>{t(`services.items.${s.slug}.name`)}</Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div>

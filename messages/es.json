@@ -233,6 +233,12 @@
     "return": "Vuelta",
     "both": "Ambos trayectos <strong>{total}</strong>",
     "confirmedOnQuote": "Se confirma en el presupuesto",
+    "airportNotice": {
+      "pickup": "Si se trata de una recogida en el aeropuerto de {airport}, se añadirá a la tarifa final un cargo de recogida de {fee}.",
+      "pickupPending": "Si se trata de una recogida en el aeropuerto de {airport}, el cargo de recogida se confirmará con el presupuesto.",
+      "dropoff": "Si se trata de un traslado al aeropuerto de {airport}, se añadirá a la tarifa final un cargo de bajada de {fee}.",
+      "dropoffPending": "Si se trata de un traslado al aeropuerto de {airport}, el cargo de bajada se confirmará con el presupuesto."
+    },
     "disclaimer": "<strong>No es un precio fijo.</strong> Contáctenos por WhatsApp, correo electrónico o teléfono para confirmar su presupuesto.",
     "bands": {
       "passengers": "{passengers} pasajeros: se aplica tarifa nocturna a cualquier hora",
@@ -317,7 +323,7 @@
   "home": {
     "hero": {
       "eyebrow": "Taxis Hackney Carriage · Luton",
-      "line1": "Servicio de taxi en Luton.",
+      "line1": "Taxis Luton y aeropuerto.",
       "line2": "Puntuales,",
       "line3": "siempre.",
       "lead": "Taxis desde y hacia Luton, Heathrow, Gatwick, Stansted y London City Airport, y todos los demás aeropuertos del Reino Unido. Cubrimos todos los trayectos locales, los viajes nacionales de larga distancia y las cuentas para empresas.",
@@ -841,8 +847,8 @@
     "translationNotice": "Esta traducción se facilita únicamente a título informativo. En caso de discrepancia, la versión en inglés es el texto jurídicamente vinculante."
   },
   "meta": {
-    "tagline": "Taxis de aeropuerto y larga distancia",
-    "description": "Luton Connect Taxis: taxis desde y hacia Luton, Heathrow, Gatwick, Stansted y London City, más trayectos locales y de larga distancia. Llame al 01582 353158."
+    "tagline": "Taxi Luton y taxi al aeropuerto LTN",
+    "description": "Taxis en Luton: taxi al aeropuerto de Luton (LTN) y traslados a Heathrow, Gatwick, Stansted y London City, más trayectos locales. Llame al 01582 353158."
   },
   "mobileBar": {
     "label": "Contacto",
@@ -1017,10 +1023,25 @@
     "items": {
       "airport-transfers": {
         "name": "Traslados al aeropuerto",
+        "seoTitle": "Taxi al aeropuerto de Luton (LTN)",
         "meta": "Luton, Heathrow, Gatwick, Stansted, London City y todos los aeropuertos del Reino Unido",
-        "title": "Traslados al aeropuerto.",
-        "lead": "Taxis desde y hacia Luton, Heathrow, Gatwick, Stansted y London City Airport, y todos los demás aeropuertos del Reino Unido.",
+        "title": "Taxi al aeropuerto de Luton y traslados.",
+        "lead": "Taxis reservados con antelación al aeropuerto de Luton, con seguimiento de vuelo y recibimiento a la llegada, más traslados a Heathrow, Gatwick, Stansted, London City y todos los aeropuertos del Reino Unido.",
         "statement": "Salga de donde salga o llegue adonde llegue, seguimos su vuelo, le esperamos donde aterriza y le llevamos de puerta a puerta.",
+        "sections": [
+          {
+            "title": "Taxi al aeropuerto de Luton",
+            "text": "Reserve un taxi al aeropuerto de Londres-Luton (LTN) desde su casa, hotel u oficina en Luton, Dunstable, Harpenden, Hitchin o alrededores. Le recogemos a la hora que mejor encaje con su vuelo, le ayudamos con el equipaje y le dejamos en la zona de bajada de pasajeros de la terminal, sin aparcamientos ni lanzaderas."
+          },
+          {
+            "title": "Taxi desde el aeropuerto de Luton",
+            "text": "¿Aterriza en Luton? Indíquenos su número de vuelo al reservar. Seguimos su vuelo, su conductor le recibe a la llegada y acordamos el punto de encuentro con usted de antemano: sin colas en la parada de taxis tras un largo viaje."
+          },
+          {
+            "title": "Traslados a Heathrow, Gatwick, Stansted y London City",
+            "text": "Desde Luton también vamos a todos los demás aeropuertos de Londres y a aeropuertos de todo el Reino Unido, en un LEVC TX e adaptado para sillas de ruedas o en un Mercedes Vito 114 para grupos de cinco o seis personas con equipaje adicional."
+          }
+        ],
         "includes": [
           "Recogidas y traslados en todos los aeropuertos del Reino Unido",
           "Seguimiento de vuelos, para que nos adaptemos si aterriza antes o después de lo previsto",
@@ -1040,6 +1061,14 @@
           {
             "q": "¿Puedo pagar en el coche?",
             "a": "Sí. Usted paga a su conductor en el coche, y se aceptan pagos con tarjeta."
+          },
+          {
+            "q": "¿Dónde me esperará el conductor en el aeropuerto de Luton?",
+            "a": "Acordamos el punto de encuentro con usted antes del viaje. Su conductor sigue su vuelo y le espera cuando sale de la zona de llegadas."
+          },
+          {
+            "q": "¿Puedo reservar un taxi al aeropuerto de Luton para un vuelo de madrugada?",
+            "a": "Sí. Reserve con antelación e indíquenos la hora de su vuelo; acordaremos una hora de recogida para que llegue a la terminal con tiempo de sobra."
           }
         ]
       },
@@ -1128,6 +1157,7 @@
       },
       "local-trips": {
         "name": "Trayectos locales",
+        "seoTitle": "Taxi en Luton para trayectos locales",
         "meta": "Luton y localidades cercanas, transporte escolar",
         "title": "Trayectos locales.",
         "lead": "Desplazamientos cotidianos por Luton y alrededores, desde el trayecto al colegio hasta el supermercado.",
@@ -1156,6 +1186,7 @@
       },
       "long-distance-national-journeys": {
         "name": "Viajes de larga distancia",
+        "seoTitle": "Taxi de larga distancia desde Luton",
         "meta": "Por todo el país, de puerta a puerta",
         "title": "Viajes nacionales de larga distancia.",
         "lead": "Viajes cómodos, de puerta a puerta, a cualquier punto del Reino Unido.",

@@ -70,7 +70,7 @@
   "home": {
     "hero": {
       "eyebrow": "Hackney Carriage taxis · Luton",
-      "line1": "Luton Taxi services.",
+      "line1": "Luton & Airport taxis.",
       "line2": "On time,",
       "line3": "every time.",
       "lead": "Taxis to & from Luton, Heathrow, Gatwick, Stansted and London City Airport and all other UK airports. We cover all local trips, long-distance national journeys, corporate accounts.",
@@ -812,10 +812,25 @@
     "items": {
       "airport-transfers": {
         "name": "Airport transfers",
+        "seoTitle": "Luton Airport Taxi & Airport Transfers",
         "meta": "Luton, Heathrow, Gatwick, Stansted, London City & all UK airports",
-        "title": "Airport transfers.",
-        "lead": "Taxis to and from Luton, Heathrow, Gatwick, Stansted and London City Airport – and all other UK airports.",
+        "title": "Luton Airport taxis & transfers.",
+        "lead": "Pre-booked Luton Airport taxis with flight tracking and meet and greet, plus transfers to Heathrow, Gatwick, Stansted, London City and every UK airport.",
         "statement": "Wherever you are flying from or into, we watch your flight, wait where you land and take you door to door.",
+        "sections": [
+          {
+            "title": "Taxi to Luton Airport",
+            "text": "Book a taxi to London Luton Airport (LTN) from your home, hotel or office in Luton, Dunstable, Harpenden, Hitchin or anywhere nearby. We pick you up at a time that suits your flight, help with your luggage and take you to the terminal drop-off, so you skip the car parks and shuttle buses."
+          },
+          {
+            "title": "Taxi from Luton Airport",
+            "text": "Landing at Luton? Give us your flight number when you book. We follow your flight, your driver meets you when you arrive and we confirm the meeting point with you in advance, so there is no queue at the taxi rank after a long journey."
+          },
+          {
+            "title": "Transfers to Heathrow, Gatwick, Stansted and London City",
+            "text": "We also drive from Luton to every other London airport and to airports across the UK, in a wheelchair-accessible LEVC TX e or a Mercedes Vito 114 for groups of five or six with extra luggage."
+          }
+        ],
         "includes": [
           "Pickups and drop-offs at every UK airport",
           "Flight monitoring, so we adjust if you land early or late",
@@ -835,6 +850,14 @@
           {
             "q": "Can I pay in the car?",
             "a": "Yes. You pay your driver in the car, and card payments are accepted."
+          },
+          {
+            "q": "Where will my driver meet me at Luton Airport?",
+            "a": "We confirm the meeting point with you before you travel. Your driver follows your flight, so they are there when you come through arrivals."
+          },
+          {
+            "q": "Can I book a taxi to Luton Airport for an early-morning flight?",
+            "a": "Yes. Book ahead and tell us your flight time, and we will agree a pickup time that gets you to the terminal with time to spare."
           }
         ]
       },
@@ -923,6 +946,7 @@
       },
       "local-trips": {
         "name": "Local trips",
+        "seoTitle": "Local Taxis in Luton & Nearby Towns",
         "meta": "Luton & nearby towns, school runs",
         "title": "Local trips.",
         "lead": "Everyday journeys around Luton and the surrounding area, from the school run to the supermarket.",
@@ -951,6 +975,7 @@
       },
       "long-distance-national-journeys": {
         "name": "Long-distance journeys",
+        "seoTitle": "Long-Distance Taxi from Luton, UK-Wide",
         "meta": "Nationwide, door to door",
         "title": "Long-distance national journeys.",
         "lead": "Comfortable, door-to-door travel to anywhere in the UK.",
@@ -1331,8 +1356,8 @@
     }
   },
   "meta": {
-    "tagline": "Airport, local and long-distance taxis",
-    "description": "Luton Connect Taxis: taxis to and from Luton, Heathrow, Gatwick, Stansted and London City, plus local and long-distance trips. Call 01582 353158."
+    "tagline": "Luton Taxis & Luton Airport Taxi Service",
+    "description": "Luton taxi firm for Luton Airport taxis and transfers to Heathrow, Gatwick, Stansted and London City, plus local and long-distance trips. Call 01582 353158."
   },
   "notFound": {
     "eyebrow": "Error 404",
