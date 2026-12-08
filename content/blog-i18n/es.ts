@@ -184,7 +184,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "En el momento de redactar este artículo (octubre de 2026), la información sobre taxis del propio aeropuerto de Londres Luton indica que la parada de black cabs está justo después de la Bus Bay A (la parada de autobuses A), cerca de la terminal, donde un encargado le asigna el siguiente taxi disponible. Los taxis reservados con antelación le esperan en la zona de recogida (Pick Up Zone) del aeropuerto o en un punto de encuentro acordado con su conductor. Los detalles pueden cambiar, así que consulte la [página oficial de taxis](https://www.london-luton.co.uk/to-and-from-lla/taxi) del aeropuerto antes de viajar."
+        "x": "En el momento de redactar este artículo (octubre de 2026), la información sobre taxis del propio aeropuerto de Londres Luton indica que la parada de black cabs está justo después de la Bus Bay A (la parada de autobuses A), cerca de la terminal, donde un encargado le asigna el siguiente taxi disponible. Los taxis reservados con antelación le esperan en la zona de recogida (Pick Up Zone) del aeropuerto o en un punto de encuentro acordado con su conductor. Los detalles pueden cambiar, así que consulte la página oficial de taxis del aeropuerto antes de viajar."
       },
       {
         "t": "p",
@@ -303,7 +303,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Hay dos maneras de conseguir un taxi en Luton. En el momento de redactar este artículo (octubre de 2026), el aeropuerto indica que los black cabs (los taxis negros tradicionales) esperan en la parada situada justo después de la Bus Bay A (la parada de autobuses A), donde un encargado le dirige al siguiente coche, y que los taxis reservados con antelación le esperan en la zona de recogida (Pick Up Zone) o en un punto de encuentro acordado. Consulte la [página oficial de taxis](https://www.london-luton.co.uk/to-and-from-lla/taxi) del aeropuerto para ver la información más reciente."
+        "x": "Hay dos maneras de conseguir un taxi en Luton. En el momento de redactar este artículo (octubre de 2026), el aeropuerto indica que los black cabs (los taxis negros tradicionales) esperan en la parada situada justo después de la Bus Bay A (la parada de autobuses A), donde un encargado le dirige al siguiente coche, y que los taxis reservados con antelación le esperan en la zona de recogida (Pick Up Zone) o en un punto de encuentro acordado. Consulte la página oficial de taxis del aeropuerto para ver la información más reciente."
       },
       {
         "t": "p",
@@ -778,7 +778,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "El aeropuerto de London Luton gestiona varios aparcamientos oficiales. Según sus [precios oficiales de aparcamiento](https://www.london-luton.co.uk/parking-prices), vigentes desde el 22 de junio de 2026 y comprobados en diciembre de 2026, los precios en taquilla del mismo día son:"
+        "x": "El aeropuerto de London Luton gestiona varios aparcamientos oficiales. Según sus precios oficiales de aparcamiento, vigentes desde el 22 de junio de 2026 y comprobados en diciembre de 2026, los precios en taquilla del mismo día son:"
       },
       {
         "t": "ul",
@@ -802,7 +802,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Pedir a un amigo o familiar que te lleve parece gratis, pero rara vez lo es. En el momento de escribir este artículo (diciembre de 2026), la [información del aeropuerto sobre la zona de dejada](https://www.london-luton.co.uk/to-and-from-lla/dropping-off) indica que la Drop Off Zone, la más cercana a la terminal, cuesta £9 hasta 12 minutos y luego £1 por cada minuto adicional. El pago se hace en línea, y quien olvida pagar puede recibir una sanción. La alternativa gratuita del aeropuerto es dejar a los pasajeros en el aparcamiento Long Stay, gratis hasta dos horas, y coger la lanzadera hasta la terminal."
+        "x": "Pedir a un amigo o familiar que te lleve parece gratis, pero rara vez lo es. En el momento de escribir este artículo (diciembre de 2026), la información del aeropuerto sobre la zona de dejada indica que la Drop Off Zone, la más cercana a la terminal, cuesta £9 hasta 12 minutos y luego £1 por cada minuto adicional. El pago se hace en línea, y quien olvida pagar puede recibir una sanción. La alternativa gratuita del aeropuerto es dejar a los pasajeros en el aparcamiento Long Stay, gratis hasta dos horas, y coger la lanzadera hasta la terminal."
       },
       {
         "t": "p",
@@ -814,7 +814,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Los trenes llegan a la estación de Luton Airport Parkway, donde el lanzadera [Luton DART](https://www.lutondart.com/tickets-fares/) te lleva a la terminal en pocos minutos. Es una buena opción si vives cerca de una estación de la línea y viajas ligero. Es menos práctico con maletas, cochecitos o niños, cuando tienes que hacer transbordo o con vuelos que salen antes de los primeros trenes de la mañana."
+        "x": "Los trenes llegan a la estación de Luton Airport Parkway, donde el lanzadera Luton DART te lleva a la terminal en pocos minutos. Es una buena opción si vives cerca de una estación de la línea y viajas ligero. Es menos práctico con maletas, cochecitos o niños, cuando tienes que hacer transbordo o con vuelos que salen antes de los primeros trenes de la mañana."
       },
       {
         "t": "h2",

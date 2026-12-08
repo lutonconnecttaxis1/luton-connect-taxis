@@ -174,7 +174,7 @@ const firstTimers: BlogPost = {
     { t: "h2", x: "How taxis work at Luton Airport" },
     {
       t: "p",
-      x: "At the time of writing (October 2026), London Luton Airport's own taxi information says the black cab rank is just past Bus Bay A, near the terminal, where a marshal sends you to the next available cab. Pre-booked taxis meet you at the airport's Pick Up Zone or at a meeting point you have agreed with your driver. Details can change, so check the airport's [official taxi page](https://www.london-luton.co.uk/to-and-from-lla/taxi) before you travel.",
+      x: "At the time of writing (October 2026), London Luton Airport's own taxi information says the black cab rank is just past Bus Bay A, near the terminal, where a marshal sends you to the next available cab. Pre-booked taxis meet you at the airport's Pick Up Zone or at a meeting point you have agreed with your driver. Details can change, so check the airport's official taxi page before you travel.",
     },
     {
       t: "p",
@@ -393,7 +393,7 @@ const arriving: BlogPost = {
     { t: "h3", x: "4. Finding your taxi" },
     {
       t: "p",
-      x: "There are two ways to get a taxi at Luton. At the time of writing (October 2026), the airport says black cabs wait at the rank just past Bus Bay A, with a marshal directing you to the next car, and that pre-booked taxis meet you at the Pick Up Zone or an agreed meeting point. Check the airport's [official taxi page](https://www.london-luton.co.uk/to-and-from-lla/taxi) for the latest information.",
+      x: "There are two ways to get a taxi at Luton. At the time of writing (October 2026), the airport says black cabs wait at the rank just past Bus Bay A, with a marshal directing you to the next car, and that pre-booked taxis meet you at the Pick Up Zone or an agreed meeting point. Check the airport's official taxi page for the latest information.",
     },
     {
       t: "p",
@@ -713,7 +713,7 @@ const parkingVsTaxi: BlogPost = {
     { t: "h2", x: "What parking at Luton Airport costs" },
     {
       t: "p",
-      x: "London Luton Airport runs several official car parks. According to its [official parking prices](https://www.london-luton.co.uk/parking-prices), effective from 22 June 2026 and checked in December 2026, the on-the-day gate prices are:",
+      x: "London Luton Airport runs several official car parks. According to its official parking prices, effective from 22 June 2026 and checked in December 2026, the on-the-day gate prices are:",
     },
     {
       t: "ul",
@@ -734,7 +734,7 @@ const parkingVsTaxi: BlogPost = {
     { t: "h2", x: "Being dropped off: the hidden costs" },
     {
       t: "p",
-      x: "Asking a friend or relative for a lift sounds free, but it rarely is. At the time of writing (December 2026), the airport's [drop-off information](https://www.london-luton.co.uk/to-and-from-lla/dropping-off) says the Drop Off Zone closest to the terminal costs £9 for up to 12 minutes, then £1 for every extra minute. Payment is made online, and drivers who forget to pay can face an enforcement charge. The airport's free alternative is to drop off at the Long Stay car park, which is free for up to two hours, and take the shuttle bus to the terminal.",
+      x: "Asking a friend or relative for a lift sounds free, but it rarely is. At the time of writing (December 2026), the airport's drop-off information says the Drop Off Zone closest to the terminal costs £9 for up to 12 minutes, then £1 for every extra minute. Payment is made online, and drivers who forget to pay can face an enforcement charge. The airport's free alternative is to drop off at the Long Stay car park, which is free for up to two hours, and take the shuttle bus to the terminal.",
     },
     {
       t: "p",
@@ -743,7 +743,7 @@ const parkingVsTaxi: BlogPost = {
     { t: "h2", x: "Taking the train and the DART" },
     {
       t: "p",
-      x: "Trains run to Luton Airport Parkway station, where the [Luton DART](https://www.lutondart.com/tickets-fares/) shuttle takes you to the terminal in a few minutes. It is a good choice if you live near a station on the line and are travelling light. It is less convenient with suitcases, pushchairs or children, when you need to change trains on the way, or for flights that leave before the first trains of the morning.",
+      x: "Trains run to Luton Airport Parkway station, where the Luton DART shuttle takes you to the terminal in a few minutes. It is a good choice if you live near a station on the line and are travelling light. It is less convenient with suitcases, pushchairs or children, when you need to change trains on the way, or for flights that leave before the first trains of the morning.",
     },
     { t: "h2", x: "Booking a taxi to Luton Airport" },
     {

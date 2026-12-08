@@ -184,7 +184,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Nach den Taxi-Informationen des London Luton Airport selbst (Stand: Oktober 2026) befindet sich der Black-Cab-Taxistand direkt hinter Bus Bay A in der Nähe des Terminals, wo Sie ein Einweiser zum nächsten freien Taxi schickt. Vorab gebuchte Taxis treffen Sie in der Pick Up Zone des Flughafens oder an einem Treffpunkt, den Sie mit Ihrem Fahrer vereinbart haben. Details können sich ändern. Prüfen Sie daher vor der Reise die [offizielle Taxi-Seite des Flughafens](https://www.london-luton.co.uk/to-and-from-lla/taxi)."
+        "x": "Nach den Taxi-Informationen des London Luton Airport selbst (Stand: Oktober 2026) befindet sich der Black-Cab-Taxistand direkt hinter Bus Bay A in der Nähe des Terminals, wo Sie ein Einweiser zum nächsten freien Taxi schickt. Vorab gebuchte Taxis treffen Sie in der Pick Up Zone des Flughafens oder an einem Treffpunkt, den Sie mit Ihrem Fahrer vereinbart haben. Details können sich ändern. Prüfen Sie daher vor der Reise die offizielle Taxi-Seite des Flughafens."
       },
       {
         "t": "p",
@@ -303,7 +303,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Es gibt zwei Möglichkeiten, in Luton ein Taxi zu bekommen. Nach Angaben des Flughafens (Stand: Oktober 2026) warten die Black Cabs (die traditionellen Londoner Taxis) am Taxistand direkt hinter Bus Bay A, wo ein Einweiser Sie zum nächsten Wagen schickt, und vorab gebuchte Taxis treffen Sie in der Pick Up Zone oder an einem vereinbarten Treffpunkt. Aktuelle Informationen finden Sie auf der [offiziellen Taxi-Seite des Flughafens](https://www.london-luton.co.uk/to-and-from-lla/taxi)."
+        "x": "Es gibt zwei Möglichkeiten, in Luton ein Taxi zu bekommen. Nach Angaben des Flughafens (Stand: Oktober 2026) warten die Black Cabs (die traditionellen Londoner Taxis) am Taxistand direkt hinter Bus Bay A, wo ein Einweiser Sie zum nächsten Wagen schickt, und vorab gebuchte Taxis treffen Sie in der Pick Up Zone oder an einem vereinbarten Treffpunkt. Aktuelle Informationen finden Sie auf der offiziellen Taxi-Seite des Flughafens."
       },
       {
         "t": "p",
@@ -778,7 +778,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Der Flughafen London Luton betreibt mehrere offizielle Parkplätze. Laut seinen [offiziellen Parkpreisen](https://www.london-luton.co.uk/parking-prices), gültig seit dem 22. Juni 2026 und im Dezember 2026 geprüft, gelten vor Ort am selben Tag folgende Preise:"
+        "x": "Der Flughafen London Luton betreibt mehrere offizielle Parkplätze. Laut seinen offiziellen Parkpreisen, gültig seit dem 22. Juni 2026 und im Dezember 2026 geprüft, gelten vor Ort am selben Tag folgende Preise:"
       },
       {
         "t": "ul",
@@ -802,7 +802,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Sich von Freunden oder Verwandten bringen zu lassen, klingt kostenlos, ist es aber selten. Zum Zeitpunkt der Erstellung (Dezember 2026) nennen die [Drop-off-Informationen des Flughafens](https://www.london-luton.co.uk/to-and-from-lla/dropping-off) für die Drop Off Zone direkt am Terminal £9 für bis zu 12 Minuten, danach £1 für jede weitere Minute. Bezahlt wird online, und wer das Bezahlen vergisst, riskiert eine Vertragsstrafe. Die kostenlose Alternative des Flughafens: Sie werden am Long-Stay-Parkplatz abgesetzt, der bis zu zwei Stunden gebührenfrei ist, und fahren mit dem Shuttle zum Terminal."
+        "x": "Sich von Freunden oder Verwandten bringen zu lassen, klingt kostenlos, ist es aber selten. Zum Zeitpunkt der Erstellung (Dezember 2026) nennen die Drop-off-Informationen des Flughafens für die Drop Off Zone direkt am Terminal £9 für bis zu 12 Minuten, danach £1 für jede weitere Minute. Bezahlt wird online, und wer das Bezahlen vergisst, riskiert eine Vertragsstrafe. Die kostenlose Alternative des Flughafens: Sie werden am Long-Stay-Parkplatz abgesetzt, der bis zu zwei Stunden gebührenfrei ist, und fahren mit dem Shuttle zum Terminal."
       },
       {
         "t": "p",
@@ -814,7 +814,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Züge halten am Bahnhof Luton Airport Parkway, von wo der [Luton DART](https://www.lutondart.com/tickets-fares/) Sie in wenigen Minuten zum Terminal bringt. Das ist eine gute Wahl, wenn Sie in der Nähe eines Bahnhofs an der Strecke wohnen und mit leichtem Gepäck reisen. Weniger bequem ist es mit Koffern, Kinderwagen oder Kindern, wenn Sie unterwegs umsteigen müssen oder bei Flügen, die vor den ersten Morgenzügen starten."
+        "x": "Züge halten am Bahnhof Luton Airport Parkway, von wo der Luton DART Sie in wenigen Minuten zum Terminal bringt. Das ist eine gute Wahl, wenn Sie in der Nähe eines Bahnhofs an der Strecke wohnen und mit leichtem Gepäck reisen. Weniger bequem ist es mit Koffern, Kinderwagen oder Kindern, wenn Sie unterwegs umsteigen müssen oder bei Flügen, die vor den ersten Morgenzügen starten."
       },
       {
         "t": "h2",

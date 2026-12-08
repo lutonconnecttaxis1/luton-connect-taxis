@@ -184,7 +184,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "La momentul redactării (octombrie 2026), informațiile despre taxi ale Aeroportului London Luton arată că stația de black cab se află imediat după Bus Bay A, lângă terminal, unde un însoțitor vă îndrumă către următorul taxi disponibil. Taxiurile rezervate în avans vă întâmpină în Pick Up Zone a aeroportului sau la un punct de întâlnire stabilit cu șoferul. Detaliile se pot schimba, așa că verificați [pagina oficială despre taxiuri](https://www.london-luton.co.uk/to-and-from-lla/taxi) a aeroportului înainte de a călători."
+        "x": "La momentul redactării (octombrie 2026), informațiile despre taxi ale Aeroportului London Luton arată că stația de black cab se află imediat după Bus Bay A, lângă terminal, unde un însoțitor vă îndrumă către următorul taxi disponibil. Taxiurile rezervate în avans vă întâmpină în Pick Up Zone a aeroportului sau la un punct de întâlnire stabilit cu șoferul. Detaliile se pot schimba, așa că verificați pagina oficială despre taxiuri a aeroportului înainte de a călători."
       },
       {
         "t": "p",
@@ -303,7 +303,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Există două moduri de a lua un taxi la Luton. La momentul redactării (octombrie 2026), aeroportul spune că black cab-urile (taxiurile londoneze tradiționale) așteaptă la stația de imediat după Bus Bay A, iar un însoțitor vă îndrumă către următoarea mașină, și că taxiurile rezervate în avans vă întâmpină în Pick Up Zone sau la un punct de întâlnire stabilit. Verificați [pagina oficială despre taxiuri](https://www.london-luton.co.uk/to-and-from-lla/taxi) a aeroportului pentru cele mai recente informații."
+        "x": "Există două moduri de a lua un taxi la Luton. La momentul redactării (octombrie 2026), aeroportul spune că black cab-urile (taxiurile londoneze tradiționale) așteaptă la stația de imediat după Bus Bay A, iar un însoțitor vă îndrumă către următoarea mașină, și că taxiurile rezervate în avans vă întâmpină în Pick Up Zone sau la un punct de întâlnire stabilit. Verificați pagina oficială despre taxiuri a aeroportului pentru cele mai recente informații."
       },
       {
         "t": "p",
@@ -778,7 +778,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Aeroportul London Luton are mai multe parcări oficiale. Conform [tarifelor oficiale de parcare](https://www.london-luton.co.uk/parking-prices), valabile din 22 iunie 2026 și verificate în decembrie 2026, prețurile plătite la barieră în ziua respectivă sunt:"
+        "x": "Aeroportul London Luton are mai multe parcări oficiale. Conform tarifelor oficiale de parcare, valabile din 22 iunie 2026 și verificate în decembrie 2026, prețurile plătite la barieră în ziua respectivă sunt:"
       },
       {
         "t": "ul",
@@ -802,7 +802,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Să rogi un prieten sau o rudă să te ducă pare gratuit, dar rareori este. La momentul redactării (decembrie 2026), [informațiile aeroportului despre drop-off](https://www.london-luton.co.uk/to-and-from-lla/dropping-off) arată că Drop Off Zone, cea mai apropiată de terminal, costă £9 pentru până la 12 minute, apoi £1 pentru fiecare minut în plus. Plata se face online, iar șoferii care uită să plătească pot primi o penalitate. Alternativa gratuită oferită de aeroport este să fii lăsat în parcarea Long Stay, gratuită până la două ore, de unde iei naveta până la terminal."
+        "x": "Să rogi un prieten sau o rudă să te ducă pare gratuit, dar rareori este. La momentul redactării (decembrie 2026), informațiile aeroportului despre drop-off arată că Drop Off Zone, cea mai apropiată de terminal, costă £9 pentru până la 12 minute, apoi £1 pentru fiecare minut în plus. Plata se face online, iar șoferii care uită să plătească pot primi o penalitate. Alternativa gratuită oferită de aeroport este să fii lăsat în parcarea Long Stay, gratuită până la două ore, de unde iei naveta până la terminal."
       },
       {
         "t": "p",
@@ -814,7 +814,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Trenurile opresc la gara Luton Airport Parkway, de unde naveta [Luton DART](https://www.lutondart.com/tickets-fares/) te duce la terminal în câteva minute. Este o alegere bună dacă locuiești lângă o gară de pe linie și călătorești cu bagaj puțin. Este mai puțin comod cu valize, cărucioare sau copii, când trebuie să schimbi trenul pe drum sau pentru zborurile care pleacă înainte de primele trenuri ale dimineții."
+        "x": "Trenurile opresc la gara Luton Airport Parkway, de unde naveta Luton DART te duce la terminal în câteva minute. Este o alegere bună dacă locuiești lângă o gară de pe linie și călătorești cu bagaj puțin. Este mai puțin comod cu valize, cărucioare sau copii, când trebuie să schimbi trenul pe drum sau pentru zborurile care pleacă înainte de primele trenuri ale dimineții."
       },
       {
         "t": "h2",
