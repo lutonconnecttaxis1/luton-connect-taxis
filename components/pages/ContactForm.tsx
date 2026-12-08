@@ -7,6 +7,7 @@ import { ArrowIcon } from "@/components/home/icons";
 import { fillSlots } from "@/components/pages/slots";
 import { CONTACT_LIMITS, CONTACT_TOPICS, validateContact, type ContactErrors, type ContactTopic } from "@/lib/contact";
 import { siteConfig } from "@/config/site";
+import { trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -71,6 +72,8 @@ export function ContactForm() {
         .catch(() => ({}));
 
       if (res.ok && data.ok) {
+        // Counted in Google Analytics as a lead, like a booking request (only after analytics consent).
+        trackEvent("generate_lead", { form: "contact" });
         setDelivered(data.delivered !== false);
         setStatus("sent");
         return;
