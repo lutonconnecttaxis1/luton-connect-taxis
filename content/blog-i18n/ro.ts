@@ -408,7 +408,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Conform regulilor privind drepturile pasagerilor din Marea Britanie, așa cum le rezumă [Civil Aviation Authority](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/) la momentul redactării (octombrie 2026), compania aeriană trebuie să vă ofere asistență dacă plecarea este întârziată cu cel puțin:"
+        "x": "Conform regulilor privind drepturile pasagerilor din Marea Britanie, așa cum le rezumă Civil Aviation Authority la momentul redactării (octombrie 2026), compania aeriană trebuie să vă ofere asistență dacă plecarea este întârziată cu cel puțin:"
       },
       {
         "t": "ul",

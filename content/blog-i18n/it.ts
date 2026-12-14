@@ -408,7 +408,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "In base alle norme del Regno Unito sui diritti dei passeggeri, come riassunte dalla [Civil Aviation Authority](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/) al momento della stesura (ottobre 2026), la compagnia aerea deve assisterla se la partenza è ritardata di almeno:"
+        "x": "In base alle norme del Regno Unito sui diritti dei passeggeri, come riassunte dalla Civil Aviation Authority al momento della stesura (ottobre 2026), la compagnia aerea deve assisterla se la partenza è ritardata di almeno:"
       },
       {
         "t": "ul",

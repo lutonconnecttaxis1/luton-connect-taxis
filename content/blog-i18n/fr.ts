@@ -408,7 +408,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "D’après les règles britanniques sur les droits des passagers, telles que résumées par la [Civil Aviation Authority](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/) au moment de la rédaction (octobre 2026), votre compagnie aérienne doit vous prendre en charge si votre départ est retardé d’au moins :"
+        "x": "D’après les règles britanniques sur les droits des passagers, telles que résumées par la Civil Aviation Authority au moment de la rédaction (octobre 2026), votre compagnie aérienne doit vous prendre en charge si votre départ est retardé d’au moins :"
       },
       {
         "t": "ul",

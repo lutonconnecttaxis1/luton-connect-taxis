@@ -408,7 +408,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "根据[英国民用航空局](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/)在撰写本文时（2026 年 10 月）对英国乘客权益规定的概述，如果您的航班起飞至少延误以下时长，航空公司必须对您提供照顾："
+        "x": "根据英国民用航空局在撰写本文时（2026 年 10 月）对英国乘客权益规定的概述，如果您的航班起飞至少延误以下时长，航空公司必须对您提供照顾："
       },
       {
         "t": "ul",

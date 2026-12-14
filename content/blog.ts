@@ -272,7 +272,7 @@ const delays: BlogPost = {
     { t: "h2", x: "What the rules say about delays" },
     {
       t: "p",
-      x: "Under the UK's passenger-rights rules, as summarised by the [Civil Aviation Authority](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/) at the time of writing (October 2026), your airline must look after you if your departure is delayed by at least:",
+      x: "Under the UK's passenger-rights rules, as summarised by the Civil Aviation Authority at the time of writing (October 2026), your airline must look after you if your departure is delayed by at least:",
     },
     {
       t: "ul",

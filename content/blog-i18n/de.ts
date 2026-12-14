@@ -408,7 +408,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Nach den britischen Fluggastrechten, wie sie die [Civil Aviation Authority](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/) zusammenfasst (Stand: Oktober 2026), muss sich Ihre Airline um Sie kümmern, wenn sich Ihr Abflug um mindestens Folgendes verspätet:"
+        "x": "Nach den britischen Fluggastrechten, wie sie die Civil Aviation Authority zusammenfasst (Stand: Oktober 2026), muss sich Ihre Airline um Sie kümmern, wenn sich Ihr Abflug um mindestens Folgendes verspätet:"
       },
       {
         "t": "ul",

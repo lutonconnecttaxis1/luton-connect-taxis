@@ -408,7 +408,7 @@ export const posts: Record<string, PostText> = {
       },
       {
         "t": "p",
-        "x": "Según las normas de derechos del pasajero del Reino Unido, tal como las resume la [Autoridad de Aviación Civil](https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/) (Civil Aviation Authority) en el momento de redactar este artículo (octubre de 2026), su aerolínea debe atenderle si su salida se retrasa al menos:"
+        "x": "Según las normas de derechos del pasajero del Reino Unido, tal como las resume la Autoridad de Aviación Civil (Civil Aviation Authority) en el momento de redactar este artículo (octubre de 2026), su aerolínea debe atenderle si su salida se retrasa al menos:"
       },
       {
         "t": "ul",
