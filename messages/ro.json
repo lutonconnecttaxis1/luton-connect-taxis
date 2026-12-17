@@ -344,6 +344,7 @@
     "intro": {
       "eyebrow": "Cine suntem",
       "statement": "Luton Connect Taxis este un operator local de taxi care acoperă tot ce aveți nevoie, de la curse locale de zi cu zi și drumuri la școală, până la conturi corporate, călătorii naționale și transferuri la aeroport. Fie că traversați țara, fie că zburați în străinătate, noi <mark>vă urmărim zborul</mark>, vă așteptăm acolo unde aterizați și vă ducem <mark>din ușă în ușă</mark> – cu o estimare clară de la început și o persoană reală la capătul firului.",
+      "links": "Aveți nevoie de un <airport>taxi la Aeroportul Luton</airport> sau de un <local>taxi local în Luton</local>?",
       "stepsTitle": "Cum funcționează rezervarea",
       "getEstimate": "Obțineți o estimare"
     },

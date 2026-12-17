@@ -1693,6 +1693,21 @@ img {
   color: var(--muted-l);
   line-height: 1.65;
 }
+.svc-guide ul {
+  display: grid;
+  gap: 10px;
+  line-height: 1.5;
+}
+.svc-guide ul a,
+.intro__links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.intro__links {
+  margin-top: 20px;
+  max-width: 36em;
+  line-height: 1.6;
+}
 
 /* service intro: what's included */
 .svc-intro__cta {

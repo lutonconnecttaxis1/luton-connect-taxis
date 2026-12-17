@@ -38,6 +38,9 @@ function keyUses(): Use[] {
   return uses;
 }
 
+/** Tags the homepage intro turns into fixed internal links (components/home/Intro.tsx); they never take an address from the text. */
+const LINK_TAGS = ["airport", "local", "heathrow", "gatwick", "stansted"];
+
 describe("messages: source ↔ en.json", () => {
   const uses = keyUses();
 
@@ -110,7 +113,7 @@ describe("messages: every language matches English", () => {
         const walk = (v: Json, where: string) => {
           if (typeof v === "string") {
             for (const m of v.matchAll(/<\/?([A-Za-z][\w-]*)/g)) {
-              if (!["mark", "strong", "b", "em"].includes(m[1])) bad.push(`${where}: <${m[1]}>`);
+              if (!["mark", "strong", "b", "em"].includes(m[1]) && !(where.endsWith(".home.intro.links") && LINK_TAGS.includes(m[1]))) bad.push(`${where}: <${m[1]}>`);
             }
           } else if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${where}[${i}]`));
           else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) walk(x, `${where}.${k}`);
@@ -127,7 +130,7 @@ describe("messages: English file", () => {
     const bad: string[] = [];
     const walk = (v: Json, where: string) => {
       if (typeof v === "string") {
-        for (const m of v.matchAll(/<\/?([A-Za-z][\w-]*)/g)) if (!["mark", "strong", "b", "em"].includes(m[1])) bad.push(`${where}: <${m[1]}>`);
+        for (const m of v.matchAll(/<\/?([A-Za-z][\w-]*)/g)) if (!["mark", "strong", "b", "em"].includes(m[1]) && !(where.endsWith(".home.intro.links") && LINK_TAGS.includes(m[1]))) bad.push(`${where}: <${m[1]}>`);
       } else if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${where}[${i}]`));
       else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) walk(x, `${where}.${k}`);
     };

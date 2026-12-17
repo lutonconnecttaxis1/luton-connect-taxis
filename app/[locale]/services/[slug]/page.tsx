@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import NextLink from "next/link";
 import { notFound } from "next/navigation";
 import { Link } from "@/components/i18n/Link";
 import { SiteShell } from "@/components/home/SiteShell";
@@ -7,6 +8,7 @@ import { Services } from "@/components/home/Services";
 import { ArrowIcon, ChevronDownIcon } from "@/components/home/icons";
 import { getService, services } from "@/components/home/service-data";
 import { siteConfig } from "@/config/site";
+import { routes } from "@/content/routes";
 import { locales, resolveLocale } from "@/lib/i18n/config";
 import { getT } from "@/lib/i18n/messages";
 import { fitDescription, pageMetadata } from "@/lib/i18n/seo";
@@ -127,6 +129,19 @@ export default async function ServicePage({ params }: Props) {
                 <p>{text}</p>
               </article>
             ))}
+            {/* Route pages are English only, so the list is shown on the English airport page. */}
+            {loc === "en" && service.slug === "airport-transfers" && (
+              <article data-reveal>
+                <h2>Popular taxi routes from Luton</h2>
+                <ul>
+                  {routes.map((r) => (
+                    <li key={r.slug}>
+                      <NextLink href={`/taxi/${r.slug}`}>Taxi from Luton to {r.short}</NextLink>
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            )}
           </div>
         </section>
       )}

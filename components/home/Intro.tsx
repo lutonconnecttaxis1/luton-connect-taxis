@@ -1,3 +1,4 @@
+import NextLink from "next/link";
 import { Link } from "@/components/i18n/Link";
 import type { Locale } from "@/lib/i18n/config";
 import { getT } from "@/lib/i18n/messages";
@@ -16,6 +17,16 @@ export function Intro({ locale }: { locale: Locale }) {
           </p>
           <p className="statement" data-reveal style={{ ["--d" as string]: "100ms" }}>
             {rich(t("home.intro.statement"))}
+          </p>
+          <p className="intro__links" data-reveal style={{ ["--d" as string]: "200ms" }}>
+            {rich(t("home.intro.links"), {
+              airport: (c, k) => <Link key={k} href="/services/airport-transfers">{c}</Link>,
+              local: (c, k) => <Link key={k} href="/services/local-trips">{c}</Link>,
+              // Route pages are English only, so these links never get a language prefix.
+              heathrow: (c, k) => <NextLink key={k} href="/taxi/luton-to-heathrow">{c}</NextLink>,
+              gatwick: (c, k) => <NextLink key={k} href="/taxi/luton-to-gatwick">{c}</NextLink>,
+              stansted: (c, k) => <NextLink key={k} href="/taxi/luton-to-stansted">{c}</NextLink>,
+            })}
           </p>
         </div>
 

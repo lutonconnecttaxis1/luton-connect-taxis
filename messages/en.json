@@ -91,6 +91,7 @@
     "intro": {
       "eyebrow": "Who we are",
       "statement": "Luton Connect Taxis is a local taxi operator covering everything from everyday local trips and school runs to corporate accounts, national travel and airport transfers. Whether you’re heading across the country or flying abroad, we <mark>watch your flight</mark>, wait where you land and take you <mark>door to door</mark> – with a clear estimate up front and a real person on the end of the phone.",
+      "links": "Need a <airport>Luton Airport taxi</airport> or a <local>local taxi in Luton</local>? We also drive <heathrow>Luton to Heathrow</heathrow>, <gatwick>Gatwick</gatwick> and <stansted>Stansted</stansted>.",
       "stepsTitle": "How booking works",
       "getEstimate": "Get an estimate"
     },
@@ -1356,8 +1357,8 @@
     }
   },
   "meta": {
-    "tagline": "Luton Taxis & Luton Airport Taxi Service",
-    "description": "Luton taxi firm for Luton Airport taxis and transfers to Heathrow, Gatwick, Stansted and London City, plus local and long-distance trips. Call 01582 353158."
+    "tagline": "Luton Taxis – Your Local Taxi Firm in Luton",
+    "description": "Local taxi firm in Luton for everyday trips, Luton Airport taxis, Heathrow, Gatwick and Stansted transfers and long-distance journeys. Call 01582 353158."
   },
   "notFound": {
     "eyebrow": "Error 404",

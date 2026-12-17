@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { services } from "@/components/home/service-data";
 import { posts } from "@/content/blog";
+import { routes } from "@/content/routes";
 import { siteConfig } from "@/config/site";
 import { absoluteUrl, alternateLanguages, locales } from "@/lib/i18n/config";
 
@@ -42,5 +43,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: alternateLanguages(siteConfig.url, path) },
     })),
   );
-  return [...pages, ...blog];
+  // Route pages ("taxi Luton to Heathrow" …) are English only.
+  const routePages: MetadataRoute.Sitemap = routes.map((r) => ({
+    url: absoluteUrl(siteConfig.url, "en", `/taxi/${r.slug}`),
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+  return [...pages, ...routePages, ...blog];
 }

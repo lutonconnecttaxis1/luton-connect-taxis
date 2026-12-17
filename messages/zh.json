@@ -344,6 +344,7 @@
     "intro": {
       "eyebrow": "关于我们",
       "statement": "Luton Connect Taxis 是一家本地出租车运营商，服务涵盖日常本地出行、接送学童、企业账户、全国出行以及机场接送。无论您是前往国内各地，还是飞往海外，我们都会<mark>关注您的航班</mark>，在您降落的地方等候，并<mark>门到门</mark>送您抵达——事先给出清晰的预估价格，电话那头始终有真人为您服务。",
+      "links": "需要<airport>卢顿机场出租车</airport>或<local>卢顿本地出租车</local>？",
       "stepsTitle": "预订流程",
       "getEstimate": "获取预估价"
     },

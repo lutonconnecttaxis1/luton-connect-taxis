@@ -344,6 +344,7 @@
     "intro": {
       "eyebrow": "Quiénes somos",
       "statement": "Luton Connect Taxis es una empresa local de taxis que cubre desde los trayectos cotidianos y el transporte escolar hasta las cuentas de empresa, los viajes nacionales y los traslados al aeropuerto. Tanto si viaja por el país como si vuela al extranjero, <mark>seguimos su vuelo</mark>, le esperamos donde aterriza y le llevamos <mark>de puerta a puerta</mark>, con una estimación clara desde el principio y una persona real al otro lado del teléfono.",
+      "links": "¿Necesita un <airport>taxi al aeropuerto de Luton</airport> o un <local>taxi local en Luton</local>?",
       "stepsTitle": "Cómo funciona la reserva",
       "getEstimate": "Calcular precio"
     },
