@@ -90,8 +90,8 @@
     },
     "intro": {
       "eyebrow": "Who we are",
-      "statement": "Luton Connect Taxis is a local taxi operator covering everything from everyday local trips and school runs to corporate accounts, national travel and airport transfers. Whether you’re heading across the country or flying abroad, we <mark>watch your flight</mark>, wait where you land and take you <mark>door to door</mark> – with a clear estimate up front and a real person on the end of the phone.",
-      "links": "Need a <airport>Luton Airport taxi</airport> or a <local>local taxi in Luton</local>? We also drive <heathrow>Luton to Heathrow</heathrow>, <gatwick>Gatwick</gatwick> and <stansted>Stansted</stansted>.",
+      "statement": "Luton Connect Taxis is a local Luton taxi company covering everything from everyday local trips and school runs to corporate accounts, national travel and airport transfers. Whether you need a cab across town or a taxi to Luton Airport for an early flight, we <mark>watch your flight</mark>, wait where you land and take you <mark>door to door</mark> – with a clear estimate up front and a real person on the end of the phone.",
+      "links": "Need a <airport>taxi to Luton Airport</airport> or a <local>local taxi in Luton</local>? We also drive <heathrow>Luton to Heathrow</heathrow>, <gatwick>Gatwick</gatwick> and <stansted>Stansted</stansted>, and long distance to towns and cities across the UK.",
       "stepsTitle": "How booking works",
       "getEstimate": "Get an estimate"
     },
@@ -817,15 +817,15 @@
         "meta": "Luton, Heathrow, Gatwick, Stansted, London City & all UK airports",
         "title": "Luton Airport taxis & transfers.",
         "lead": "Pre-booked Luton Airport taxis with flight tracking and meet and greet, plus transfers to Heathrow, Gatwick, Stansted, London City and every UK airport.",
-        "statement": "Wherever you are flying from or into, we watch your flight, wait where you land and take you door to door.",
+        "statement": "Wherever you are flying from or into, we watch your flight, wait where you land and take you door to door – a London Luton Airport taxi with a clear price estimate before you book.",
         "sections": [
           {
             "title": "Taxi to Luton Airport",
-            "text": "Book a taxi to London Luton Airport (LTN) from your home, hotel or office in Luton, Dunstable, Harpenden, Hitchin or anywhere nearby. We pick you up at a time that suits your flight, help with your luggage and take you to the terminal drop-off, so you skip the car parks and shuttle buses."
+            "text": "Book a taxi to London Luton Airport (LTN) from your home, hotel or office in Luton, Dunstable, Harpenden, Hitchin or anywhere nearby. We pick you up at a time that suits your flight, help with your luggage and take you to the terminal drop-off, so you skip the car parks, parking charges and shuttle buses. Want to know the price of a taxi to Luton Airport? Enter your pickup address in our online estimate and you see the fare and the airport drop-off fee in seconds."
           },
           {
             "title": "Taxi from Luton Airport",
-            "text": "Landing at Luton? Give us your flight number when you book. We follow your flight, your driver meets you when you arrive and we confirm the meeting point with you in advance, so there is no queue at the taxi rank after a long journey."
+            "text": "Landing at Luton? Give us your flight number when you book. We follow your flight, your driver meets you when you arrive (meet and greet) and we confirm the meeting point with you in advance, so there is no queue at the taxi rank after a long journey. A pre-booked taxi from Luton Airport takes you home, to your hotel, or anywhere in London and the UK."
           },
           {
             "title": "Transfers to Heathrow, Gatwick, Stansted and London City",
