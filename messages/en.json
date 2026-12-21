@@ -70,10 +70,10 @@
   "home": {
     "hero": {
       "eyebrow": "Hackney Carriage taxis · Luton",
-      "line1": "Luton & Airport taxis.",
+      "line1": "Luton taxis.",
       "line2": "On time,",
       "line3": "every time.",
-      "lead": "Taxis to & from Luton, Heathrow, Gatwick, Stansted and London City Airport and all other UK airports. We cover all local trips, long-distance national journeys, corporate accounts.",
+      "lead": "Your local Luton taxi firm for everyday trips, school runs, corporate accounts and long-distance journeys, plus transfers to Luton, Heathrow, Gatwick, Stansted and every UK airport.",
       "note": "Estimate only – not a fixed price. Pay your driver in the car. Confirm your quote by WhatsApp, email or phone."
     },
     "marquee": {
@@ -813,7 +813,7 @@
     "items": {
       "airport-transfers": {
         "name": "Airport transfers",
-        "seoTitle": "Luton Airport Taxi & Airport Transfers",
+        "seoTitle": "Luton Airport Taxi – To & From LTN, 24/7",
         "meta": "Luton, Heathrow, Gatwick, Stansted, London City & all UK airports",
         "title": "Luton Airport taxis & transfers.",
         "lead": "Pre-booked Luton Airport taxis with flight tracking and meet and greet, plus transfers to Heathrow, Gatwick, Stansted, London City and every UK airport.",
@@ -1358,7 +1358,7 @@
   },
   "meta": {
     "tagline": "Luton Taxis – Your Local Taxi Firm in Luton",
-    "description": "Local taxi firm in Luton for everyday trips, Luton Airport taxis, Heathrow, Gatwick and Stansted transfers and long-distance journeys. Call 01582 353158."
+    "description": "Local Luton taxi firm for everyday trips, school runs, corporate accounts and long-distance journeys across the UK, plus airport transfers. Call 01582 353158."
   },
   "notFound": {
     "eyebrow": "Error 404",
