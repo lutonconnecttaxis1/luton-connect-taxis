@@ -901,5 +901,96 @@ export const posts: Record<string, PostText> = {
         "x": "Ottieni subito una stima sul nostro [modulo di prenotazione](/#quote), chiamaci al [01582 353158](tel:+441582353158), scrivici su [WhatsApp](https://wa.me/441582353158) o invia un'e-mail a [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Oltre ai transfer aeroportuali, offriamo [taxi per matrimoni](/services/wedding-taxi-hire), [servizi di corriere](/services/courier-services) in giornata e [altri viaggi](/services/other-journeys), così puoi contare su un'unica azienda locale per ogni spostamento."
       }
     ]
+  },
+  "luton-airport-hotels-taxi": {
+    "title": "Hotel dell'aeroporto di Luton: come arrivarci in taxi, di giorno e di notte",
+    "seoTitle": "Hotel dell'aeroporto di Luton in taxi",
+    "description": "Dormi in un hotel dell'aeroporto di Luton? Come andare dal terminal all'hotel, perché conviene dormire lì prima di un volo all'alba e come prenotare un taxi.",
+    "excerpt": "Dove si trovano gli hotel dell'aeroporto, come raggiungerli dal terminal e come arrivare puntuali al volo la mattina dopo.",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Ogni settimana migliaia di viaggiatori passano una notte in un hotel vicino all'aeroporto di Londra Luton. Alcuni arrivano con un volo serale e vogliono un letto vicino, altri dormono lì prima di una partenza all'alba per non guidare sulla M1 alle quattro del mattino. In entrambi i casi, il breve tragitto tra il terminal e l'hotel può essere la parte più scomoda del viaggio. Questa guida spiega dove si trovano gli hotel, come raggiungerli e perché un taxi prenotato in anticipo rende tutto più semplice."
+      },
+      {
+        "t": "h2",
+        "x": "Dove si trovano gli hotel dell'aeroporto di Luton"
+      },
+      {
+        "t": "p",
+        "x": "Gli hotel intorno all'aeroporto si dividono in pochi gruppi, e il modo migliore per raggiungere il tuo dipende da dove si trova. Controlla l'indirizzo sulla prenotazione prima di partire, perché anche un hotel con «Luton Airport» nel nome può trovarsi a qualche minuto di auto dal terminal."
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Accanto al terminal:** pochi hotel, come l'Hampton by Hilton, sono a breve distanza a piedi dagli arrivi. Con poco bagaglio e bel tempo puoi andare a piedi.",
+          "**Lungo le strade dell'aeroporto:** diversi hotel si trovano su Airport Way e sulle strade verso la città. Sono a pochi minuti in auto, ma non facili da raggiungere a piedi con le valigie.",
+          "**Nel centro di Luton:** gli hotel vicino alla stazione e al centro commerciale sono adatti a viaggi di lavoro e visite in famiglia, a circa dieci o quindici minuti dal terminal in auto.",
+          "**Hotel di campagna:** tenute come Luton Hoo, ai margini della città, sono molto richieste per matrimoni, eventi e occasioni speciali, e si raggiungono meglio in auto o in taxi."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Dal terminal al tuo hotel"
+      },
+      {
+        "t": "p",
+        "x": "Quando esci dagli arrivi di solito hai tre possibilità. Puoi andare a piedi, se il tuo hotel è davvero accanto. Puoi cercare la navetta dell'hotel, se il tuo hotel ne ha una, ma controlla orari ed eventuali costi prima di partire, perché alcune funzionano solo in certe fasce orarie. Oppure puoi prendere un taxi, che ti porta dal terminal direttamente all'ingresso dell'hotel, a qualsiasi ora atterri."
+      },
+      {
+        "t": "p",
+        "x": "Con un [trasferimento aeroportuale](/services/airport-transfers) prenotato in anticipo non devi fare la fila al posteggio taxi dopo un lungo volo. Comunicaci il numero del volo: lo seguiamo e il tuo autista è lì quando atterri davvero, non quando era previsto l'arrivo. Incontri l'autista nel punto concordato e ti aiuta con i bagagli. La nostra guida sull'[arrivo all'aeroporto di Luton](/blog/arriving-at-luton-airport-taxi-rank) spiega le zone di ritiro più nel dettaglio."
+      },
+      {
+        "t": "note",
+        "x": "Anche i brevi tragitti verso gli hotel intorno all'aeroporto si prenotano. Dicci il nome del tuo hotel e ti daremo una stima prima della conferma."
+      },
+      {
+        "t": "h2",
+        "x": "Volo all'alba? Dormi lì la sera prima"
+      },
+      {
+        "t": "p",
+        "x": "Molte persone che abitano più lontano prenotano un hotel vicino all'aeroporto la sera prima di una partenza all'alba. Significa una serata tranquilla, una buona dormita e un breve tragitto al mattino, invece di uscire di casa al buio. Il taxi è comodo a entrambe le estremità: ti portiamo all'hotel la sera da tutto il Bedfordshire, l'Hertfordshire o da più lontano, e ti veniamo a prendere alla porta dell'hotel la mattina in tempo per il check-in. Se stai confrontando i costi, il nostro articolo su [parcheggio o taxi](/blog/luton-airport-parking-vs-taxi) mostra come un hotel e un taxi si confrontano con una settimana di parcheggio in aeroporto."
+      },
+      {
+        "t": "h2",
+        "x": "I ritiri in hotel che facciamo ogni giorno"
+      },
+      {
+        "t": "p",
+        "x": "I nostri autisti conoscono bene gli hotel di Luton e dintorni, tra cui Holiday Inn Express, Travelodge, Chiltern Hotel, Stockwood Hotel, Linton Hotel, City Hotel, Thistle Express e Luton Hoo. Ti prendiamo all'ingresso dell'hotel, di giorno e di notte, e paghi l'autista in auto, anche con carta. Per chi ha bisogno di un accesso senza gradini, il nostro LEVC TX e elettrico ha una rampa per sedie a rotelle, e il nostro Mercedes Vito porta fino a sei persone con i bagagli. Puoi vedere entrambi i veicoli nella pagina della nostra [flotta](/fleet)."
+      },
+      {
+        "t": "h2",
+        "x": "Proseguire il viaggio dall'hotel"
+      },
+      {
+        "t": "p",
+        "x": "Non tutti quelli che dormono a Luton partono da Luton. Accompagniamo gli ospiti degli hotel di Luton anche a Heathrow, Gatwick, Stansted e London City, nel centro di Londra e in [viaggi a lunga distanza](/services/long-distance-national-journeys) in tutto il paese. Le aziende possono aprire un [conto aziendale](/services/corporate-accounts), così i tragitti hotel e aeroporto di dipendenti e clienti si prenotano tramite un unico contatto."
+      },
+      {
+        "t": "h2",
+        "x": "Cinque consigli per un trasferimento in hotel senza pensieri"
+      },
+      {
+        "t": "ol",
+        "x": [
+          "Controlla l'indirizzo completo del tuo hotel, non solo il nome, prima di prenotare il taxi.",
+          "Aggiungi il numero del volo alla prenotazione, così il ritiro si adatta se il volo arriva in anticipo o in ritardo.",
+          "Per i voli all'alba, prenota il taxi del mattino insieme all'hotel, soprattutto durante le vacanze scolastiche.",
+          "Chiedi all'hotel se ha una navetta e a che ore, così conosci le tue opzioni.",
+          "Salva il nostro numero nel telefono, per chiamare se i tuoi piani cambiano all'ultimo momento."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Prenota il tuo taxi per l'hotel"
+      },
+      {
+        "t": "p",
+        "x": "Ottieni subito una stima con il nostro [modulo di prenotazione](/#quote), chiamaci al [01582 353158](tel:+441582353158), scrivici su [WhatsApp](https://wa.me/441582353158) o invia un'email a [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Le stime non sono prezzi fissi: confermiamo il preventivo prima del viaggio. Per brevi tragitti in città offriamo anche [corse locali in taxi](/services/local-trips) a qualsiasi ora."
+      }
+    ]
   }
 };

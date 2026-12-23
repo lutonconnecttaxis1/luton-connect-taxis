@@ -814,8 +814,108 @@ const parkingVsTaxi: BlogPost = {
   ],
 };
 
+const hotelsGuide: BlogPost = {
+  "slug": "luton-airport-hotels-taxi",
+  "title": "Luton Airport Hotels: How to Get There by Taxi, Day or Night",
+  "seoTitle": "Luton Airport Hotels by Taxi: A Guide",
+  "description": "Staying at a Luton Airport hotel? How to get from the terminal to your hotel, why a stay before an early flight helps, and how to book a hotel taxi in Luton.",
+  "excerpt": "Where the airport hotels are, how to reach them from the terminal, and how to get to your flight on time the next morning.",
+  "published": "2026-12-23",
+  "photo": images.airportTransfers,
+  "related": [
+    "arriving-at-luton-airport-taxi-rank",
+    "luton-airport-parking-vs-taxi",
+    "airport-transfers-from-luton-guide"
+  ],
+  "blocks": [
+    {
+      "t": "p",
+      "x": "Thousands of travellers spend a night at a hotel near London Luton Airport every week. Some arrive on a late flight and want a bed close by, others stay the night before an early departure so they are not driving down the M1 at four in the morning. Whichever group you are in, the short trip between the terminal and your hotel can be the most awkward part of the journey. This guide explains where the hotels are, the ways to reach them, and how a pre-booked taxi makes the whole thing simpler."
+    },
+    {
+      "t": "h2",
+      "x": "Where the Luton Airport hotels are"
+    },
+    {
+      "t": "p",
+      "x": "Hotels around the airport fall into a few groups, and the right way to reach yours depends on which group it is in. Check the address on your booking before you travel, because a hotel with \"Luton Airport\" in its name can still be a short drive from the terminal."
+    },
+    {
+      "t": "ul",
+      "x": [
+        "**Next to the terminal:** a small number of hotels, such as the Hampton by Hilton, are a short walk from arrivals. With light luggage and good weather you can walk.",
+        "**Around the airport roads:** several hotels sit along Airport Way and the roads towards the town. They are a few minutes away by car, but not an easy walk with suitcases.",
+        "**In Luton town centre:** hotels near the station and the shopping centre suit business trips and people visiting family, and are about ten to fifteen minutes from the terminal by road.",
+        "**Country-house hotels:** estates such as Luton Hoo, on the edge of town, are popular for weddings, events and special occasions, and are best reached by car or taxi."
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "Getting from the terminal to your hotel"
+    },
+    {
+      "t": "p",
+      "x": "When you come out of arrivals you usually have three choices. You can walk, if your hotel really is next door. You can look for a hotel shuttle bus, if your hotel runs one, but check the times and any charge before you travel, because some only run at certain hours. Or you can take a taxi, which goes straight from the terminal to the hotel entrance whatever time you land."
+    },
+    {
+      "t": "p",
+      "x": "A pre-booked [airport transfer](/services/airport-transfers) means you do not have to queue at the rank after a long flight. Give us your flight number and we follow your flight, so your driver is there when you actually land, not when the plane was due. You meet your driver at the agreed point, and they help with your luggage. Our guide to [arriving at Luton Airport](/blog/arriving-at-luton-airport-taxi-rank) explains the pickup areas in more detail."
+    },
+    {
+      "t": "note",
+      "x": "Short hotel trips around the airport still count as a booking. Tell us your hotel name and we will give you an estimate before you confirm."
+    },
+    {
+      "t": "h2",
+      "x": "Early flight? Stay the night before"
+    },
+    {
+      "t": "p",
+      "x": "Many people living further away book a hotel near the airport the night before an early departure. It means a calm evening, a proper sleep and a short ride in the morning, instead of leaving home in the dark. A taxi works well at both ends: we can bring you to the hotel in the evening, from anywhere in Bedfordshire, Hertfordshire or further afield, and collect you from the hotel door in the morning in good time for check-in. If you are comparing costs, our article on [parking or a taxi](/blog/luton-airport-parking-vs-taxi) shows how a hotel stay and a taxi can compare with leaving your car at the airport for a week."
+    },
+    {
+      "t": "h2",
+      "x": "Hotel pickups we do every day"
+    },
+    {
+      "t": "p",
+      "x": "Our drivers know the hotels in and around Luton well, including the Holiday Inn Express, Travelodge, Chiltern Hotel, Stockwood Hotel, Linton Hotel, City Hotel, Thistle Express and Luton Hoo. We pick up from the hotel entrance, day or night, and you pay the driver in the car, with card accepted. For guests who need step-free access, our electric LEVC TX e has a ramp for wheelchair users, and our Mercedes Vito takes up to six people with luggage. You can see both cars on our [fleet](/fleet) page."
+    },
+    {
+      "t": "h2",
+      "x": "Travelling on from your hotel"
+    },
+    {
+      "t": "p",
+      "x": "Not everyone staying in Luton is flying from Luton. We also drive guests from Luton hotels to Heathrow, Gatwick, Stansted and London City, to central London, and on [long-distance journeys](/services/long-distance-national-journeys) across the country. Business visitors can set up a [corporate account](/services/corporate-accounts), so hotel and airport trips for staff and clients are booked through one contact."
+    },
+    {
+      "t": "h2",
+      "x": "Five tips for a smooth hotel transfer"
+    },
+    {
+      "t": "ol",
+      "x": [
+        "Check the full address of your hotel, not just its name, before you book your taxi.",
+        "Add your flight number to the booking, so your pickup moves if your flight is early or late.",
+        "For early flights, book your morning taxi when you book the hotel, especially in school holidays.",
+        "Ask the hotel whether it has a shuttle, and at what times, so you know your options.",
+        "Keep our number in your phone, so you can call if your plans change at short notice."
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "Book your hotel taxi"
+    },
+    {
+      "t": "p",
+      "x": "Get an instant estimate on our [booking form](/#quote), call us on [01582 353158](tel:+441582353158), message us on [WhatsApp](https://wa.me/441582353158) or email [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Estimates are not fixed prices: we confirm your quote before the journey. For short trips around town we also offer [local taxi journeys](/services/local-trips) at any hour."
+    }
+  ]
+};
+
 /** Newest first; articles with the same date keep the order below. */
-export const posts: readonly BlogPost[] = [parkingVsTaxi, guide, firstTimers, arriving, delays, areas, nightTravel].sort((a, b) =>
+export const posts: readonly BlogPost[] = [hotelsGuide, parkingVsTaxi, guide, firstTimers, arriving, delays, areas, nightTravel].sort((a, b) =>
   b.published.localeCompare(a.published),
 );
 

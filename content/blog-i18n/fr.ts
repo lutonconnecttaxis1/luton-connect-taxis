@@ -901,5 +901,96 @@ export const posts: Record<string, PostText> = {
         "x": "Obtenez une estimation immédiate sur notre [formulaire de réservation](/#quote), appelez-nous au [01582 353158](tel:+441582353158), écrivez-nous sur [WhatsApp](https://wa.me/441582353158) ou envoyez un e-mail à [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). En plus des transferts aéroport, nous proposons des [taxis pour mariages](/services/wedding-taxi-hire), des [services de coursier](/services/courier-services) le jour même et [d'autres trajets](/services/other-journeys) : une seule entreprise locale pour tous vos déplacements."
       }
     ]
+  },
+  "luton-airport-hotels-taxi": {
+    "title": "Hôtels de l'aéroport de Luton : y aller en taxi, de jour comme de nuit",
+    "seoTitle": "Hôtels de l'aéroport de Luton en taxi",
+    "description": "Vous dormez dans un hôtel de l'aéroport de Luton ? Comment rejoindre votre hôtel depuis le terminal, l'intérêt d'une nuit avant un vol matinal et comment réserver.",
+    "excerpt": "Où se trouvent les hôtels de l'aéroport, comment les rejoindre depuis le terminal et comment arriver à l'heure à votre vol le lendemain matin.",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Chaque semaine, des milliers de voyageurs passent une nuit dans un hôtel près de l'aéroport de Londres Luton. Certains arrivent par un vol tardif et veulent un lit tout près, d'autres dorment sur place avant un départ matinal pour ne pas prendre la M1 à quatre heures du matin. Dans tous les cas, le court trajet entre le terminal et l'hôtel est souvent la partie la plus compliquée du voyage. Ce guide explique où se trouvent les hôtels, comment les rejoindre et pourquoi un taxi réservé à l'avance simplifie tout."
+      },
+      {
+        "t": "h2",
+        "x": "Où se trouvent les hôtels de l'aéroport de Luton"
+      },
+      {
+        "t": "p",
+        "x": "Les hôtels autour de l'aéroport se répartissent en quelques groupes, et la meilleure façon de rejoindre le vôtre dépend de son emplacement. Vérifiez l'adresse indiquée sur votre réservation avant de partir : un hôtel qui porte le nom « Luton Airport » peut tout de même se trouver à quelques minutes de route du terminal."
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**À côté du terminal :** quelques hôtels, comme le Hampton by Hilton, sont à quelques minutes à pied des arrivées. Avec peu de bagages et par beau temps, vous pouvez y aller à pied.",
+          "**Le long des routes de l'aéroport :** plusieurs hôtels se trouvent sur Airport Way et sur les routes vers la ville. Ils sont à quelques minutes en voiture, mais pas faciles à rejoindre à pied avec des valises.",
+          "**Dans le centre de Luton :** les hôtels proches de la gare et du centre commercial conviennent aux voyages d'affaires et aux visites en famille, à dix ou quinze minutes du terminal en voiture.",
+          "**Les hôtels de campagne :** des domaines comme Luton Hoo, en bordure de la ville, sont prisés pour les mariages, les événements et les grandes occasions, et se rejoignent plutôt en voiture ou en taxi."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Du terminal à votre hôtel"
+      },
+      {
+        "t": "p",
+        "x": "En sortant des arrivées, vous avez généralement trois possibilités. Vous pouvez marcher, si votre hôtel est vraiment à côté. Vous pouvez prendre une navette d'hôtel, si votre hôtel en propose une, mais vérifiez les horaires et un éventuel tarif avant de partir, car certaines ne circulent qu'à certaines heures. Ou vous pouvez prendre un taxi, qui vous conduit directement du terminal à l'entrée de l'hôtel, quelle que soit l'heure d'atterrissage."
+      },
+      {
+        "t": "p",
+        "x": "Avec un [transfert aéroport](/services/airport-transfers) réservé à l'avance, vous n'avez pas à faire la queue à la station de taxis après un long vol. Donnez-nous votre numéro de vol : nous suivons votre vol et votre chauffeur est là quand vous atterrissez réellement, pas à l'heure prévue. Vous retrouvez votre chauffeur au point convenu et il vous aide avec vos bagages. Notre guide sur l'[arrivée à l'aéroport de Luton](/blog/arriving-at-luton-airport-taxi-rank) détaille les zones de prise en charge."
+      },
+      {
+        "t": "note",
+        "x": "Les courts trajets vers les hôtels autour de l'aéroport sont des réservations comme les autres. Donnez-nous le nom de votre hôtel et nous vous donnons une estimation avant votre confirmation."
+      },
+      {
+        "t": "h2",
+        "x": "Vol matinal ? Dormez sur place la veille"
+      },
+      {
+        "t": "p",
+        "x": "Beaucoup de voyageurs qui habitent plus loin réservent un hôtel près de l'aéroport la veille d'un départ matinal. Cela signifie une soirée calme, une vraie nuit de sommeil et un court trajet le matin, au lieu de partir de chez soi dans le noir. Le taxi est pratique aux deux extrémités : nous vous conduisons à l'hôtel le soir, depuis tout le Bedfordshire, le Hertfordshire ou plus loin, et venons vous chercher à la porte de l'hôtel le matin, à temps pour l'enregistrement. Si vous comparez les coûts, notre article [parking ou taxi](/blog/luton-airport-parking-vs-taxi) montre comment un hôtel et un taxi se comparent à une semaine de stationnement à l'aéroport."
+      },
+      {
+        "t": "h2",
+        "x": "Les prises en charge d'hôtel que nous assurons chaque jour"
+      },
+      {
+        "t": "p",
+        "x": "Nos chauffeurs connaissent bien les hôtels de Luton et des environs, notamment le Holiday Inn Express, le Travelodge, le Chiltern Hotel, le Stockwood Hotel, le Linton Hotel, le City Hotel, le Thistle Express et Luton Hoo. Nous vous prenons à l'entrée de l'hôtel, de jour comme de nuit, et vous payez le chauffeur dans la voiture, carte acceptée. Pour les clients qui ont besoin d'un accès sans marche, notre LEVC TX e électrique dispose d'une rampe pour fauteuil roulant, et notre Mercedes Vito accueille jusqu'à six personnes avec leurs bagages. Vous pouvez voir les deux véhicules sur notre page [flotte](/fleet)."
+      },
+      {
+        "t": "h2",
+        "x": "Continuer votre voyage depuis l'hôtel"
+      },
+      {
+        "t": "p",
+        "x": "Tous ceux qui dorment à Luton ne partent pas forcément de Luton. Nous conduisons aussi les clients des hôtels de Luton à Heathrow, Gatwick, Stansted et London City, dans le centre de Londres et sur de [longues distances](/services/long-distance-national-journeys) partout dans le pays. Les voyageurs d'affaires peuvent ouvrir un [compte entreprise](/services/corporate-accounts) afin que les trajets hôtel et aéroport du personnel et des clients soient réservés auprès d'un seul interlocuteur."
+      },
+      {
+        "t": "h2",
+        "x": "Cinq conseils pour un transfert hôtel sans souci"
+      },
+      {
+        "t": "ol",
+        "x": [
+          "Vérifiez l'adresse complète de votre hôtel, pas seulement son nom, avant de réserver votre taxi.",
+          "Indiquez votre numéro de vol lors de la réservation, pour que la prise en charge s'adapte si votre vol arrive en avance ou en retard.",
+          "Pour un vol matinal, réservez votre taxi du matin en même temps que l'hôtel, surtout pendant les vacances scolaires.",
+          "Demandez à l'hôtel s'il propose une navette et à quelles heures, pour connaître vos options.",
+          "Enregistrez notre numéro dans votre téléphone, pour pouvoir appeler si vos plans changent au dernier moment."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Réservez votre taxi pour l'hôtel"
+      },
+      {
+        "t": "p",
+        "x": "Obtenez une estimation immédiate via notre [formulaire de réservation](/#quote), appelez-nous au [01582 353158](tel:+441582353158), écrivez-nous sur [WhatsApp](https://wa.me/441582353158) ou envoyez un e-mail à [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Les estimations ne sont pas des prix fixes : nous confirmons votre devis avant le trajet. Pour les courts trajets en ville, nous proposons aussi des [courses locales en taxi](/services/local-trips) à toute heure."
+      }
+    ]
   }
 };

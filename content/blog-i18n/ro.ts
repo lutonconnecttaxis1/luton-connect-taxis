@@ -901,5 +901,96 @@ export const posts: Record<string, PostText> = {
         "x": "Obține o estimare instant în [formularul de rezervare](/#quote), sună-ne la [01582 353158](tel:+441582353158), scrie-ne pe [WhatsApp](https://wa.me/441582353158) sau trimite un e-mail la [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Pe lângă transferurile la aeroport, ne ocupăm și de [taxi pentru nunți](/services/wedding-taxi-hire), [servicii de curierat](/services/courier-services) în aceeași zi și [alte călătorii](/services/other-journeys), așa că te poți baza pe o singură firmă locală pentru orice drum."
       }
     ]
+  },
+  "luton-airport-hotels-taxi": {
+    "title": "Hotelurile de la aeroportul Luton: cum ajungi cu taxiul, zi și noapte",
+    "seoTitle": "Hoteluri aeroport Luton cu taxiul",
+    "description": "Stai la un hotel de lângă aeroportul Luton? Cum ajungi de la terminal la hotel, de ce merită o noapte înainte de un zbor devreme și cum rezervi un taxi.",
+    "excerpt": "Unde sunt hotelurile de la aeroport, cum ajungi la ele de la terminal și cum ajungi la timp la zbor a doua zi dimineață.",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "În fiecare săptămână, mii de călători petrec o noapte la un hotel de lângă aeroportul London Luton. Unii sosesc cu un zbor târziu și vor un pat aproape, alții dorm acolo înainte de o plecare devreme, ca să nu conducă pe M1 la patru dimineața. Indiferent de situație, scurtul drum dintre terminal și hotel poate fi cea mai incomodă parte a călătoriei. Acest ghid explică unde sunt hotelurile, cum ajungi la ele și de ce un taxi rezervat din timp face totul mai simplu."
+      },
+      {
+        "t": "h2",
+        "x": "Unde sunt hotelurile de la aeroportul Luton"
+      },
+      {
+        "t": "p",
+        "x": "Hotelurile din jurul aeroportului se împart în câteva grupuri, iar cea mai bună cale de a ajunge la al tău depinde de locul în care se află. Verifică adresa din rezervare înainte de călătorie, pentru că și un hotel cu „Luton Airport” în nume poate fi la câteva minute de mers cu mașina de terminal."
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Lângă terminal:** câteva hoteluri, precum Hampton by Hilton, sunt la câteva minute de mers pe jos de sosiri. Cu bagaj puțin și vreme bună, poți merge pe jos.",
+          "**Pe drumurile aeroportului:** mai multe hoteluri sunt pe Airport Way și pe drumurile spre oraș. Sunt la câteva minute cu mașina, dar greu de ajuns pe jos cu valize.",
+          "**În centrul orașului Luton:** hotelurile de lângă gară și centrul comercial sunt potrivite pentru călătorii de afaceri și vizite la familie și sunt la zece-cincisprezece minute de terminal cu mașina.",
+          "**Hoteluri de tip conac:** domenii precum Luton Hoo, la marginea orașului, sunt căutate pentru nunți, evenimente și ocazii speciale și se ajunge cel mai ușor cu mașina sau cu taxiul."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "De la terminal la hotel"
+      },
+      {
+        "t": "p",
+        "x": "Când ieși din zona de sosiri ai de obicei trei variante. Poți merge pe jos, dacă hotelul este chiar alături. Poți căuta autobuzul de transfer al hotelului, dacă hotelul are unul, dar verifică orele și eventualul cost înainte de călătorie, pentru că unele circulă doar la anumite ore. Sau poți lua un taxi, care te duce direct de la terminal la intrarea hotelului, oricând ai ateriza."
+      },
+      {
+        "t": "p",
+        "x": "Cu un [transfer la aeroport](/services/airport-transfers) rezervat din timp nu trebuie să stai la coadă la stația de taxi după un zbor lung. Spune-ne numărul zborului și îl urmărim, așa că șoferul te așteaptă când aterizezi de fapt, nu la ora programată. Te întâlnești cu șoferul în locul stabilit și te ajută cu bagajele. Ghidul nostru despre [sosirea la aeroportul Luton](/blog/arriving-at-luton-airport-taxi-rank) explică mai detaliat zonele de preluare."
+      },
+      {
+        "t": "note",
+        "x": "Și drumurile scurte spre hotelurile din jurul aeroportului se rezervă. Spune-ne numele hotelului și îți dăm o estimare înainte să confirmi."
+      },
+      {
+        "t": "h2",
+        "x": "Zbor devreme? Dormi acolo cu o seară înainte"
+      },
+      {
+        "t": "p",
+        "x": "Mulți oameni care locuiesc mai departe rezervă un hotel lângă aeroport în seara dinaintea unei plecări devreme. Asta înseamnă o seară liniștită, un somn bun și un drum scurt dimineața, în loc să pleci de acasă pe întuneric. Taxiul e util la ambele capete: te ducem la hotel seara din tot Bedfordshire, Hertfordshire sau de mai departe și te luăm de la ușa hotelului dimineața, la timp pentru check-in. Dacă vrei să compari costurile, articolul nostru despre [parcare sau taxi](/blog/luton-airport-parking-vs-taxi) arată cum se compară un hotel și un taxi cu o săptămână de parcare la aeroport."
+      },
+      {
+        "t": "h2",
+        "x": "Preluările de la hoteluri pe care le facem zilnic"
+      },
+      {
+        "t": "p",
+        "x": "Șoferii noștri cunosc bine hotelurile din Luton și împrejurimi, printre care Holiday Inn Express, Travelodge, Chiltern Hotel, Stockwood Hotel, Linton Hotel, City Hotel, Thistle Express și Luton Hoo. Te luăm de la intrarea hotelului, zi și noapte, iar plata se face la șofer în mașină, inclusiv cu cardul. Pentru cei care au nevoie de acces fără trepte, LEVC TX e electric are rampă pentru scaune cu rotile, iar Mercedes Vito are loc pentru până la șase persoane cu bagaje. Poți vedea ambele mașini pe pagina [flotei](/fleet) noastre."
+      },
+      {
+        "t": "h2",
+        "x": "Mai departe de la hotel"
+      },
+      {
+        "t": "p",
+        "x": "Nu toți cei care stau în Luton zboară din Luton. Ducem oaspeții hotelurilor din Luton și la Heathrow, Gatwick, Stansted și London City, în centrul Londrei și în [călătorii pe distanțe lungi](/services/long-distance-national-journeys) în toată țara. Firmele pot deschide un [cont corporativ](/services/corporate-accounts), astfel încât drumurile la hotel și la aeroport ale angajaților și clienților să fie rezervate printr-o singură persoană de contact."
+      },
+      {
+        "t": "h2",
+        "x": "Cinci sfaturi pentru un transfer la hotel fără probleme"
+      },
+      {
+        "t": "ol",
+        "x": [
+          "Verifică adresa completă a hotelului, nu doar numele, înainte să rezervi taxiul.",
+          "Adaugă numărul zborului în rezervare, ca preluarea să se ajusteze dacă zborul ajunge mai devreme sau mai târziu.",
+          "Pentru zborurile devreme, rezervă taxiul de dimineață odată cu hotelul, mai ales în vacanțele școlare.",
+          "Întreabă la hotel dacă are transfer cu autobuzul și la ce ore, ca să-ți știi opțiunile.",
+          "Salvează numărul nostru în telefon, ca să ne poți suna dacă planurile se schimbă în ultimul moment."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Rezervă-ți taxiul spre hotel"
+      },
+      {
+        "t": "p",
+        "x": "Obține imediat o estimare prin [formularul de rezervare](/#quote), sună-ne la [01582 353158](tel:+441582353158), scrie-ne pe [WhatsApp](https://wa.me/441582353158) sau trimite un e-mail la [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Estimările nu sunt prețuri fixe: confirmăm oferta înainte de călătorie. Pentru drumuri scurte prin oraș oferim și [curse locale cu taxiul](/services/local-trips) la orice oră."
+      }
+    ]
   }
 };
