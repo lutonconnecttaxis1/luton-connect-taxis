@@ -914,8 +914,113 @@ const hotelsGuide: BlogPost = {
   ]
 };
 
+const priceGuide: BlogPost = {
+  "slug": "taxi-to-luton-airport-price",
+  "title": "How Much Is a Taxi to Luton Airport? Typical Prices From Nearby Towns",
+  "seoTitle": "Taxi to Luton Airport: Price Guide",
+  "description": "How much does a taxi to Luton Airport cost? Typical day and night prices from Luton, Dunstable, Harpenden, Hitchin, St Albans and more, plus tips to pay less.",
+  "excerpt": "Typical day and night taxi prices to Luton Airport from nearby towns, what changes the fare, and how to keep the cost down.",
+  "published": "2026-12-25",
+  "photo": images.taxi,
+  "related": [
+    "luton-airport-parking-vs-taxi",
+    "arriving-at-luton-airport-taxi-rank",
+    "taxi-to-luton-airport-from-luton-areas"
+  ],
+  "blocks": [
+    {
+      "t": "p",
+      "x": "\"How much is a taxi to Luton Airport?\" is one of the questions we hear most. The honest answer is that it depends on where you start, what time you travel and how many people are going. To make it easier to plan, this guide gives typical prices from the towns around Luton, explains what can change your fare, and shares a few simple ways to pay less for your airport taxi."
+    },
+    {
+      "t": "h2",
+      "x": "The short answer"
+    },
+    {
+      "t": "p",
+      "x": "From Luton town centre, a taxi to the airport usually costs around **£15** during the day. From nearby towns such as Dunstable, Harpenden and Hitchin, most trips come to between £25 and £35 for a daytime ride. The airport also charges every car that uses its drop-off zone, and we show that charge as a separate line, so you always see the full picture before you book."
+    },
+    {
+      "t": "h2",
+      "x": "Typical taxi prices to Luton Airport"
+    },
+    {
+      "t": "p",
+      "x": "The prices below are worked out from our published rates, which are the same rates our online estimate uses. Daytime trips (06:00 to 23:00) for one to four passengers cost £8 plus £2.40 a mile. Night-time trips, and all trips for five or six passengers, cost £10 plus £3 a mile. Distances are approximate road miles to the terminal."
+    },
+    {
+      "t": "ul",
+      "x": [
+        "**Luton town centre (about 3 miles):** around £15 by day, £19 at night.",
+        "**Dunstable, Houghton Regis or Harpenden (about 7 miles):** around £25 by day, £31 at night.",
+        "**Hitchin (about 10 miles):** around £32 by day, £40 at night.",
+        "**St Albans (about 12 miles):** around £37 by day, £46 at night.",
+        "**Leighton Buzzard or Hemel Hempstead (about 15 miles):** around £44 by day, £55 at night.",
+        "**Bedford (about 22 miles):** around £61 by day, £76 at night.",
+        "**Milton Keynes (about 27 miles):** around £73 by day, £91 at night."
+      ]
+    },
+    {
+      "t": "note",
+      "x": "These are guide prices, not fixed prices. Your own estimate is worked out from your exact pickup address, and we confirm your quote before the journey."
+    },
+    {
+      "t": "h2",
+      "x": "What changes the price"
+    },
+    {
+      "t": "ul",
+      "x": [
+        "**The time you travel.** Pickups between 23:00 and 06:00 use the night rate, which matters for early-morning flights.",
+        "**How many of you there are.** Groups of five or six travel in our Mercedes Vito at the night rate, at any time of day. Split between six people, that is still a low price per person.",
+        "**Your exact address.** Two homes in the same town can be a mile or two apart, so the estimate always uses your real pickup point.",
+        "**The airport drop-off charge.** At the time of writing (December 2026), Luton Airport charges £9 for up to 12 minutes in its Drop Off Zone. Your estimate shows the airport fee on its own line.",
+        "**Extra stops.** Picking up a friend on the way adds the extra distance to the fare."
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "Coming back: a taxi from Luton Airport"
+    },
+    {
+      "t": "p",
+      "x": "The same rates apply on the way home. If you book your return with your flight number, we follow your flight and your driver is there when you land, even if the plane is early or late. You meet your driver at the agreed point, and they help with your luggage. Our guide to [arriving at Luton Airport](/blog/arriving-at-luton-airport-taxi-rank) explains how the pickup works."
+    },
+    {
+      "t": "h2",
+      "x": "Five ways to pay less for your airport taxi"
+    },
+    {
+      "t": "ol",
+      "x": [
+        "Pre-book your [airport transfer](/services/airport-transfers) so you know the price before you travel.",
+        "If your flight times allow, travel between 06:00 and 23:00 to get the day rate.",
+        "Share the taxi with the people you are flying with and split the fare.",
+        "For a week or more away, compare a return taxi with airport parking. Our article on [parking or a taxi](/blog/luton-airport-parking-vs-taxi) shows how the costs add up.",
+        "Book your return at the same time, so you are not paying for a last-minute ride after a long flight."
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "Are taxi fares to Luton Airport agreed in advance?"
+    },
+    {
+      "t": "p",
+      "x": "Yes, as far as possible. You get an instant estimate on our website, and we confirm your quote by WhatsApp, phone or email before your journey, so there are no surprises at the end. You pay the driver in the car, and card payments are accepted. Both our cars, the wheelchair-accessible LEVC TX e and the Mercedes Vito, are shown on our [fleet](/fleet) page."
+    },
+    {
+      "t": "h2",
+      "x": "Get your price now"
+    },
+    {
+      "t": "p",
+      "x": "Enter your pickup address on our [booking form](/#quote) to see your estimate in seconds, call us on [01582 353158](tel:+441582353158), message us on [WhatsApp](https://wa.me/441582353158) or email [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). We drive to and from Luton Airport 24 hours a day, every day of the year."
+    }
+  ]
+};
+
 /** Newest first; articles with the same date keep the order below. */
-export const posts: readonly BlogPost[] = [hotelsGuide, parkingVsTaxi, guide, firstTimers, arriving, delays, areas, nightTravel].sort((a, b) =>
+export const posts: readonly BlogPost[] = [priceGuide, hotelsGuide, parkingVsTaxi, guide, firstTimers, arriving, delays, areas, nightTravel].sort((a, b) =>
   b.published.localeCompare(a.published),
 );
 

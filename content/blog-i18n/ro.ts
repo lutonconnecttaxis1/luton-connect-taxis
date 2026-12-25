@@ -992,5 +992,101 @@ export const posts: Record<string, PostText> = {
         "x": "Obține imediat o estimare prin [formularul de rezervare](/#quote), sună-ne la [01582 353158](tel:+441582353158), scrie-ne pe [WhatsApp](https://wa.me/441582353158) sau trimite un e-mail la [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Estimările nu sunt prețuri fixe: confirmăm oferta înainte de călătorie. Pentru drumuri scurte prin oraș oferim și [curse locale cu taxiul](/services/local-trips) la orice oră."
       }
     ]
+  },
+  "taxi-to-luton-airport-price": {
+    "title": "Cât costă un taxi până la aeroportul Luton? Prețuri tipice din orașele apropiate",
+    "seoTitle": "Taxi aeroport Luton: ghid de prețuri",
+    "description": "Cât costă un taxi până la aeroportul Luton? Prețuri tipice de zi și de noapte din Luton, Dunstable, Harpenden, Hitchin, St Albans și altele, plus sfaturi de economisire.",
+    "excerpt": "Prețuri tipice de zi și de noapte pentru un taxi la aeroportul Luton din orașele apropiate, ce schimbă tariful și cum plătești mai puțin.",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "„Cât costă un taxi până la aeroportul Luton?” este una dintre întrebările pe care le auzim cel mai des. Răspunsul sincer este că depinde de unde pleci, la ce oră călătorești și câte persoane sunteți. Ca să-ți fie mai ușor să planifici, acest ghid oferă prețuri tipice din orașele din jurul Luton, explică ce poate schimba tariful și îți dă câteva metode simple de a plăti mai puțin pentru taxiul la aeroport."
+      },
+      {
+        "t": "h2",
+        "x": "Răspunsul scurt"
+      },
+      {
+        "t": "p",
+        "x": "Din centrul orașului Luton, un taxi până la aeroport costă de obicei în jur de **£15** în timpul zilei. Din orașele apropiate, precum Dunstable, Harpenden și Hitchin, majoritatea curselor costă între £25 și £35 pentru o cursă de zi. Aeroportul taxează și fiecare mașină care folosește zona de debarcare, iar noi afișăm această taxă pe un rând separat, ca să vezi prețul complet înainte de rezervare."
+      },
+      {
+        "t": "h2",
+        "x": "Prețuri tipice pentru un taxi la aeroportul Luton"
+      },
+      {
+        "t": "p",
+        "x": "Prețurile de mai jos sunt calculate pe baza tarifelor noastre publicate, aceleași folosite de estimarea online. Cursele de zi (06:00–23:00) pentru una până la patru persoane costă £8 plus £2.40 pe milă. Cursele de noapte și toate cursele pentru cinci sau șase persoane costă £10 plus £3 pe milă. Distanțele sunt mile rutiere aproximative până la terminal."
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Centrul orașului Luton (circa 3 mile):** în jur de £15 ziua, £19 noaptea.",
+          "**Dunstable, Houghton Regis sau Harpenden (circa 7 mile):** în jur de £25 ziua, £31 noaptea.",
+          "**Hitchin (circa 10 mile):** în jur de £32 ziua, £40 noaptea.",
+          "**St Albans (circa 12 mile):** în jur de £37 ziua, £46 noaptea.",
+          "**Leighton Buzzard sau Hemel Hempstead (circa 15 mile):** în jur de £44 ziua, £55 noaptea.",
+          "**Bedford (circa 22 de mile):** în jur de £61 ziua, £76 noaptea.",
+          "**Milton Keynes (circa 27 de mile):** în jur de £73 ziua, £91 noaptea."
+        ]
+      },
+      {
+        "t": "note",
+        "x": "Acestea sunt prețuri orientative, nu prețuri fixe. Estimarea ta se calculează după adresa exactă de preluare, iar noi confirmăm oferta înainte de călătorie."
+      },
+      {
+        "t": "h2",
+        "x": "Ce schimbă prețul"
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Ora la care călătorești.** Preluările între 23:00 și 06:00 au tariful de noapte, ceea ce contează pentru zborurile de dimineață devreme.",
+          "**Câte persoane sunteți.** Grupurile de cinci sau șase călătoresc în Mercedes Vito cu tariful de noapte, la orice oră. Împărțit la șase persoane, este totuși un preț mic de persoană.",
+          "**Adresa ta exactă.** Două case din același oraș pot fi la o milă sau două distanță, așa că estimarea folosește mereu locul tău real de preluare.",
+          "**Taxa de debarcare a aeroportului.** La momentul scrierii (decembrie 2026), aeroportul Luton percepe £9 pentru maximum 12 minute în Drop Off Zone. Estimarea afișează taxa de aeroport pe un rând separat.",
+          "**Opriri suplimentare.** Dacă iei pe cineva pe drum, distanța în plus se adaugă la tarif."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "La întoarcere: un taxi de la aeroportul Luton"
+      },
+      {
+        "t": "p",
+        "x": "La întoarcere se aplică aceleași tarife. Dacă rezervi cursa de întoarcere cu numărul zborului, îți urmărim zborul, iar șoferul te așteaptă când aterizezi, chiar dacă avionul vine mai devreme sau mai târziu. Te întâlnești cu șoferul în locul stabilit și te ajută cu bagajele. Ghidul nostru despre [sosirea la aeroportul Luton](/blog/arriving-at-luton-airport-taxi-rank) explică cum funcționează preluarea."
+      },
+      {
+        "t": "h2",
+        "x": "Cinci moduri de a plăti mai puțin pentru taxiul la aeroport"
+      },
+      {
+        "t": "ol",
+        "x": [
+          "Rezervă din timp [transferul la aeroport](/services/airport-transfers), ca să știi prețul înainte de călătorie.",
+          "Dacă orele zborului permit, călătorește între 06:00 și 23:00 pentru tariful de zi.",
+          "Împarte taxiul cu cei care zboară cu tine și împărțiți tariful.",
+          "Dacă pleci o săptămână sau mai mult, compară un taxi dus-întors cu parcarea de la aeroport. Articolul nostru despre [parcare sau taxi](/blog/luton-airport-parking-vs-taxi) arată cum se adună costurile.",
+          "Rezervă întoarcerea în același timp, ca să nu plătești o cursă de ultim moment după un zbor lung."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Tarifele până la aeroportul Luton se stabilesc dinainte?"
+      },
+      {
+        "t": "p",
+        "x": "Da, pe cât posibil. Primești imediat o estimare pe site-ul nostru, iar noi confirmăm oferta pe WhatsApp, la telefon sau pe e-mail înainte de călătorie, ca să nu existe surprize la final. Plătești șoferului în mașină, inclusiv cu cardul. Ambele noastre mașini, LEVC TX e accesibil pentru scaune cu rotile și Mercedes Vito, sunt prezentate pe pagina [flotei](/fleet) noastre."
+      },
+      {
+        "t": "h2",
+        "x": "Află prețul acum"
+      },
+      {
+        "t": "p",
+        "x": "Introdu adresa de preluare în [formularul de rezervare](/#quote) ca să vezi estimarea în câteva secunde, sună-ne la [01582 353158](tel:+441582353158), scrie-ne pe [WhatsApp](https://wa.me/441582353158) sau trimite un e-mail la [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Facem curse spre și dinspre aeroportul Luton 24 de ore din 24, în fiecare zi a anului."
+      }
+    ]
   }
 };

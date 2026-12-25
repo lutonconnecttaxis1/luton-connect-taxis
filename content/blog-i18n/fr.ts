@@ -992,5 +992,101 @@ export const posts: Record<string, PostText> = {
         "x": "Obtenez une estimation immédiate via notre [formulaire de réservation](/#quote), appelez-nous au [01582 353158](tel:+441582353158), écrivez-nous sur [WhatsApp](https://wa.me/441582353158) ou envoyez un e-mail à [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Les estimations ne sont pas des prix fixes : nous confirmons votre devis avant le trajet. Pour les courts trajets en ville, nous proposons aussi des [courses locales en taxi](/services/local-trips) à toute heure."
       }
     ]
+  },
+  "taxi-to-luton-airport-price": {
+    "title": "Combien coûte un taxi pour l'aéroport de Luton ? Prix types depuis les villes voisines",
+    "seoTitle": "Taxi aéroport de Luton : guide des prix",
+    "description": "Combien coûte un taxi pour l'aéroport de Luton ? Prix types de jour et de nuit depuis Luton, Dunstable, Harpenden, Hitchin, St Albans, et conseils pour payer moins.",
+    "excerpt": "Prix types de jour et de nuit pour un taxi vers l'aéroport de Luton depuis les villes voisines, ce qui fait varier le tarif et comment payer moins.",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "« Combien coûte un taxi pour l'aéroport de Luton ? » est l'une des questions que l'on nous pose le plus. La réponse honnête : cela dépend de votre point de départ, de l'heure du trajet et du nombre de passagers. Pour vous aider à préparer votre voyage, ce guide donne des prix types depuis les villes autour de Luton, explique ce qui peut faire varier le tarif et propose quelques astuces simples pour payer moins cher votre taxi pour l'aéroport."
+      },
+      {
+        "t": "h2",
+        "x": "La réponse courte"
+      },
+      {
+        "t": "p",
+        "x": "Depuis le centre de Luton, un taxi pour l'aéroport coûte généralement environ **£15** en journée. Depuis les villes voisines comme Dunstable, Harpenden et Hitchin, la plupart des trajets coûtent entre £25 et £35 pour un trajet de jour. L'aéroport facture aussi chaque voiture qui utilise sa zone de dépose, et nous affichons ce montant sur une ligne séparée, pour que vous voyiez le prix complet avant de réserver."
+      },
+      {
+        "t": "h2",
+        "x": "Prix types d'un taxi pour l'aéroport de Luton"
+      },
+      {
+        "t": "p",
+        "x": "Les prix ci-dessous sont calculés à partir de nos tarifs publiés, les mêmes que ceux de notre estimation en ligne. Les trajets de jour (06:00 à 23:00) pour un à quatre passagers coûtent £8 plus £2.40 par mile. Les trajets de nuit, et tous les trajets pour cinq ou six passagers, coûtent £10 plus £3 par mile. Les distances sont des miles routiers approximatifs jusqu'au terminal."
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**Centre de Luton (environ 3 miles) :** environ £15 de jour, £19 de nuit.",
+          "**Dunstable, Houghton Regis ou Harpenden (environ 7 miles) :** environ £25 de jour, £31 de nuit.",
+          "**Hitchin (environ 10 miles) :** environ £32 de jour, £40 de nuit.",
+          "**St Albans (environ 12 miles) :** environ £37 de jour, £46 de nuit.",
+          "**Leighton Buzzard ou Hemel Hempstead (environ 15 miles) :** environ £44 de jour, £55 de nuit.",
+          "**Bedford (environ 22 miles) :** environ £61 de jour, £76 de nuit.",
+          "**Milton Keynes (environ 27 miles) :** environ £73 de jour, £91 de nuit."
+        ]
+      },
+      {
+        "t": "note",
+        "x": "Ce sont des prix indicatifs, pas des prix fixes. Votre estimation est calculée à partir de votre adresse exacte de prise en charge, et nous confirmons votre devis avant le trajet."
+      },
+      {
+        "t": "h2",
+        "x": "Ce qui fait varier le prix"
+      },
+      {
+        "t": "ul",
+        "x": [
+          "**L'heure du trajet.** Les prises en charge entre 23:00 et 06:00 sont au tarif de nuit, ce qui compte pour les vols tôt le matin.",
+          "**Le nombre de passagers.** Les groupes de cinq ou six voyagent dans notre Mercedes Vito au tarif de nuit, à toute heure. Partagé entre six personnes, cela reste un prix bas par personne.",
+          "**Votre adresse exacte.** Deux maisons d'une même ville peuvent être à un ou deux miles d'écart, c'est pourquoi l'estimation utilise toujours votre vrai point de départ.",
+          "**Les frais de dépose de l'aéroport.** Au moment de la rédaction (décembre 2026), l'aéroport de Luton facture £9 pour 12 minutes maximum dans sa Drop Off Zone. Votre estimation affiche les frais d'aéroport sur une ligne séparée.",
+          "**Les arrêts supplémentaires.** Passer prendre quelqu'un en chemin ajoute la distance supplémentaire au tarif."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Au retour : un taxi depuis l'aéroport de Luton"
+      },
+      {
+        "t": "p",
+        "x": "Les mêmes tarifs s'appliquent au retour. Si vous réservez votre retour avec votre numéro de vol, nous suivons votre vol et votre chauffeur est là à votre atterrissage, même si l'avion est en avance ou en retard. Vous retrouvez votre chauffeur au point convenu et il vous aide avec vos bagages. Notre guide sur l'[arrivée à l'aéroport de Luton](/blog/arriving-at-luton-airport-taxi-rank) explique le fonctionnement de la prise en charge."
+      },
+      {
+        "t": "h2",
+        "x": "Cinq façons de payer moins votre taxi pour l'aéroport"
+      },
+      {
+        "t": "ol",
+        "x": [
+          "Réservez votre [transfert aéroport](/services/airport-transfers) à l'avance pour connaître le prix avant de partir.",
+          "Si vos horaires de vol le permettent, voyagez entre 06:00 et 23:00 pour profiter du tarif de jour.",
+          "Partagez le taxi avec les personnes qui voyagent avec vous et divisez le prix.",
+          "Pour une semaine ou plus, comparez un taxi aller-retour avec le parking de l'aéroport. Notre article [parking ou taxi](/blog/luton-airport-parking-vs-taxi) montre comment les coûts s'additionnent.",
+          "Réservez votre retour en même temps, pour ne pas payer une course de dernière minute après un long vol."
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Les tarifs pour l'aéroport de Luton sont-ils convenus à l'avance ?"
+      },
+      {
+        "t": "p",
+        "x": "Oui, autant que possible. Vous obtenez une estimation immédiate sur notre site, et nous confirmons votre devis par WhatsApp, téléphone ou e-mail avant le trajet, pour éviter toute surprise à l'arrivée. Vous payez le chauffeur dans la voiture, carte acceptée. Nos deux véhicules, le LEVC TX e accessible en fauteuil roulant et le Mercedes Vito, sont présentés sur notre page [flotte](/fleet)."
+      },
+      {
+        "t": "h2",
+        "x": "Obtenez votre prix maintenant"
+      },
+      {
+        "t": "p",
+        "x": "Saisissez votre adresse de prise en charge dans notre [formulaire de réservation](/#quote) pour voir votre estimation en quelques secondes, appelez-nous au [01582 353158](tel:+441582353158), écrivez-nous sur [WhatsApp](https://wa.me/441582353158) ou envoyez un e-mail à [admin@lutonconnecttaxis.com](mailto:admin@lutonconnecttaxis.com). Nous assurons les trajets vers et depuis l'aéroport de Luton 24 heures sur 24, tous les jours de l'année."
+      }
+    ]
   }
 };
