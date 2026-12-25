@@ -118,6 +118,9 @@ export default async function RoutePage({ params }: Props) {
               <li>
                 <NextLink href="/services/airport-transfers">Luton Airport taxis and all airport transfers</NextLink>
               </li>
+              <li>
+                <NextLink href="/blog/taxi-to-luton-airport-price">How much is a taxi to Luton Airport?</NextLink>
+              </li>
             </ul>
           </article>
         </div>

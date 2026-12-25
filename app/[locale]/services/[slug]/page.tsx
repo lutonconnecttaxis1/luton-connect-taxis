@@ -142,6 +142,25 @@ export default async function ServicePage({ params }: Props) {
                 </ul>
               </article>
             )}
+            {loc === "en" && service.slug === "airport-transfers" && (
+              <article data-reveal>
+                <h2>Luton Airport taxi guides</h2>
+                <ul>
+                  <li>
+                    <NextLink href="/blog/taxi-to-luton-airport-price">How much is a taxi to Luton Airport?</NextLink>
+                  </li>
+                  <li>
+                    <NextLink href="/blog/luton-airport-hotels-taxi">Luton Airport hotels by taxi</NextLink>
+                  </li>
+                  <li>
+                    <NextLink href="/blog/luton-airport-parking-vs-taxi">Luton Airport parking or a taxi?</NextLink>
+                  </li>
+                  <li>
+                    <NextLink href="/blog/arriving-at-luton-airport-taxi-rank">Arriving at Luton Airport: finding your taxi</NextLink>
+                  </li>
+                </ul>
+              </article>
+            )}
           </div>
         </section>
       )}
