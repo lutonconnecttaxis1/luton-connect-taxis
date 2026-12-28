@@ -25,6 +25,15 @@ function rememberChoice(locale: Locale) {
  */
 const menuOrder: readonly Locale[] = ["zh", "en", "fr", "de", "it", "ro", "es"];
 
+/**
+ * Route pages (/taxi/…) exist in English only. In other languages they answer 404, so the menu
+ * sends those languages to their airport transfers page instead of a missing page.
+ */
+function targetPath(code: Locale, rest: string): string {
+  if (code !== "en" && rest.startsWith("/taxi/")) return "/services/airport-transfers";
+  return rest;
+}
+
 /** The language menu in the header. Plain links, so it also works without JavaScript. */
 export function LanguageSwitcher() {
   const t = useT();
@@ -59,14 +68,14 @@ export function LanguageSwitcher() {
         {menuOrder.map((code) => (
           <li key={code}>
             <a
-              href={localeHref(code, rest)}
+              href={localeHref(code, targetPath(code, rest))}
               lang={localeInfo[code].htmlLang}
               hrefLang={localeInfo[code].htmlLang}
               aria-current={code === current ? "true" : undefined}
               onClick={(event) => {
                 rememberChoice(code);
                 // Keep ?query and #hash when switching language.
-                event.currentTarget.href = `${localeHref(code, rest)}${window.location.search}${window.location.hash}`;
+                event.currentTarget.href = `${localeHref(code, targetPath(code, rest))}${window.location.search}${window.location.hash}`;
               }}
             >
               {localeInfo[code].name}
