@@ -1075,6 +1075,7 @@
       },
       "wedding-taxi-hire": {
         "name": "Închiriere taxi pentru nunți",
+        "seoTitle": "Taxi pentru nunți în Luton",
         "meta": "Taxiuri electrice LEVC, negre sau alb perlat",
         "title": "Închiriere taxi pentru nunți.",
         "lead": "Sosiți cu stil și cu luxul britanic emblematic: taxiuri electrice LEVC în negrul clasic londonez sau în alb perlat.",
@@ -1130,6 +1131,7 @@
       },
       "courier-services": {
         "name": "Servicii de curierat",
+        "seoTitle": "Curierat cu taxiul în Luton",
         "meta": "Documente și colete, din ușă în ușă",
         "title": "Servicii de curierat.",
         "lead": "Documente, colete și obiecte urgente ridicate și livrate cu taxiul, din ușă în ușă.",

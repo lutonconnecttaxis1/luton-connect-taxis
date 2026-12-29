@@ -1075,6 +1075,7 @@
       },
       "wedding-taxi-hire": {
         "name": "Location de taxi pour mariage",
+        "seoTitle": "Taxi pour mariage à Luton",
         "meta": "Taxis électriques LEVC, noirs ou blanc perle",
         "title": "Location de taxi pour mariage.",
         "lead": "Arrivez avec style et le luxe britannique emblématique : taxis électriques LEVC en noir londonien classique ou en blanc nacré.",
@@ -1130,6 +1131,7 @@
       },
       "courier-services": {
         "name": "Services de coursier",
+        "seoTitle": "Coursier en taxi à Luton",
         "meta": "Documents et colis, de porte à porte",
         "title": "Services de coursier.",
         "lead": "Documents, colis et objets urgents récupérés et livrés en taxi, de porte à porte.",

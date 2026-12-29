@@ -114,7 +114,7 @@
       "eyebrowMore": "More services",
       "title": "Where to?",
       "titleMore": "Also from us.",
-      "sub": "Airport runs, weddings, parcels, local trips, national journeys and business accounts – quoted by WhatsApp, phone or email."
+      "sub": "Luton Airport taxis, local Luton taxis, long-distance journeys, business accounts, weddings and parcels – quoted by WhatsApp, phone or email."
     },
     "fleet": {
       "eyebrow": "Our fleet",
@@ -864,6 +864,7 @@
       },
       "wedding-taxi-hire": {
         "name": "Wedding Taxi Hire",
+        "seoTitle": "Wedding Taxi Hire in Luton",
         "meta": "LEVC electric taxis, black or pearl white",
         "title": "Wedding Taxi Hire.",
         "lead": "Arrive in style with iconic British luxury – LEVC electric taxis in classic London Black or Pearl White.",
@@ -919,6 +920,7 @@
       },
       "courier-services": {
         "name": "Courier services",
+        "seoTitle": "Taxi Courier Service in Luton",
         "meta": "Documents & parcels, door to door",
         "title": "Courier services.",
         "lead": "Documents, parcels and urgent items collected and delivered by taxi, door to door.",
